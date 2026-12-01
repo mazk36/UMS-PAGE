@@ -8,7 +8,7 @@
 - `vite.config.ts` usa `/ums/` en modo `github-pages`; el build normal mantiene `/`.
 - `src/utils/asset.ts` adapta las rutas de recursos al alojamiento.
 - React Router usa la ruta base de Vite.
-- El build genera entradas HTML para páginas principales, fichas de vehículos y noticias. Así los accesos directos y las recargas tienen archivos estáticos en GitHub Pages. Nuevas fichas y noticias se incorporan automáticamente desde `src/data/site.ts`.
+- El build genera entradas HTML para páginas principales y noticias. Así los accesos directos y las recargas tienen archivos estáticos en GitHub Pages. Nuevas noticias se incorporan automáticamente desde `src/data/site.ts`.
 - `404.html` conserva la interfaz de página no encontrada para otras rutas.
 - Los metadatos sociales apuntan a GitHub Pages en la compilación específica.
 - El dominio gratuito de proyecto tiene la forma `cuenta.github.io/repositorio/`; «ums» es el nombre de proyecto en la dirección. No se ha comprado ni configurado un dominio propio.

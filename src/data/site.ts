@@ -1,7 +1,7 @@
 import {asset} from '../utils/asset';
 import {brand} from './brand';
 export const site = {name:brand.name,university:'Universidad Nacional de Ingeniería',location:'Lima, Perú',tagline:brand.motto,email:null as string|null,instagram:null as string|null,linkedin:null as string|null,hero:asset('/images/cars/concept.svg'),notice:'Identidad UMS integrada · Contenido del equipo en preparación'};
-export const navigation = [{label:'Inicio',path:'/'},{label:'Nosotros',path:'/nosotros'},{label:'Monoplazas',path:'/monoplazas'},{label:'Noticias',path:'/noticias'},{label:'Patrocinadores',path:'/patrocinadores'},{label:'Contacto',path:'/contacto'}];
+export const navigation = [{label:'Inicio',path:'/'},{label:'Nosotros',path:'/nosotros'},{label:'Noticias',path:'/noticias'},{label:'Patrocinadores',path:'/patrocinadores'},{label:'Contacto',path:'/contacto'}];
 export const departments = [
  ['Aerodinámica','El aire también forma parte del diseño.','Estudio del flujo, simulación CFD y desarrollo de superficies aerodinámicas.'],
  ['Chasis','La estructura de cada decisión.','Diseño estructural, seguridad e integración de los sistemas del monoplaza.'],
@@ -14,7 +14,6 @@ export const departments = [
  ['Marketing y patrocinio','Construir conexiones.','Comunicación del proyecto y desarrollo de relaciones con colaboradores.']
 ].map(([name,tagline,description],i)=>({id:i,name,tagline,description}));
 export const process = [{name:'Diseñar',text:'Una idea se convierte en ingeniería. Modelado, simulación y decisiones fundamentadas.'},{name:'Fabricar',text:'Del CAD al taller. Materiales, procesos y precisión para dar forma al proyecto.'},{name:'Validar',text:'Medir, analizar y mejorar. Cada prueba contrasta el diseño con la realidad.'},{name:'Competir',text:'Poner a prueba el trabajo en equipo en un entorno internacional de ingeniería.'}];
-export const vehicles=[{slug:'concepto-uni',name:'Proyecto UNI',year:'Concepto provisional',image:site.hero,description:'Un espacio para presentar nuestro monoplaza: las decisiones de diseño, los sistemas que lo componen y las personas que lo hacen posible.',specs:[['Propulsión','Por confirmar'],['Masa','Por confirmar'],['Potencia','Por confirmar'],['Chasis','Por confirmar'],['Aerodinámica','Por confirmar'],['Temporada','Por confirmar']]}];
 export type Member={name:string;role:string;department:string;specialty:string;photo:string};
 export const members:Member[]=[];
 export type Sponsor={name:string;category:string;logo:string;url:string};

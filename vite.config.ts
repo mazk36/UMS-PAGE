@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
-import {news,vehicles} from './src/data/site';
+import {news} from './src/data/site';
 const originalOrigin='https://formula-sae-uni-lima.warmlatte64.chatgpt.site/';
 export default defineConfig(({mode})=>{
  const pages=mode==='github-pages';
@@ -15,7 +15,7 @@ export default defineConfig(({mode})=>{
     if(!pages)return;
     const html=bundle['index.html'];
     if(!html||html.type!=='asset')throw new Error('Missing built index.html');
-    const paths=['nosotros','equipo','departamentos','monoplazas','competicion','investigacion','noticias','patrocinadores','contacto','informacion',...vehicles.map(v=>`monoplazas/${v.slug}`),...news.map(n=>`noticias/${n.slug}`)];
+    const paths=['nosotros','equipo','departamentos','competicion','investigacion','noticias','patrocinadores','contacto','informacion',...news.map(n=>`noticias/${n.slug}`)];
     for(const path of paths)this.emitFile({type:'asset',fileName:`${path}/index.html`,source:html.source});
     this.emitFile({type:'asset',fileName:'404.html',source:html.source});
     this.emitFile({type:'asset',fileName:'.nojekyll',source:''});

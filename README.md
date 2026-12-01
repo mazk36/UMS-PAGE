@@ -18,7 +18,7 @@ npm run preview
 ```
 
 ## Dónde editar
-- `src/data/site.ts`: textos, enlaces, imagen principal, integrantes, departamentos, monoplazas, fichas, noticias, patrocinadores y líneas de investigación.
+- `src/data/site.ts`: textos, enlaces, imagen principal, integrantes, departamentos, noticias, patrocinadores y líneas de investigación.
 - `src/styles/brand-tokens.css`: paleta oficial rotulada, tipografías provisionales y roles derivados.
 - `src/styles/theme.css`: composición, espacios y reglas responsive. Tailwind se integra mediante el plugin de Vite; el diseño está centralizado principalmente en clases semánticas para facilitar cambios precisos.
 - `src/components/HomeSections.tsx`: secciones independientes de la portada.
@@ -31,7 +31,7 @@ npm run preview
 - `public/videos/`: videos futuros.
 - `public/documents/`: documentos descargables.
 
-Para cambiar la portada, añadir el archivo a `public/images/` y modificar `site.hero`. Para añadir un miembro o patrocinador, usar los tipos `Member` y `Sponsor` de `site.ts`. Para un nuevo vehículo, añadir su objeto con un `slug` único y sus especificaciones; su página se crea automáticamente. Las noticias también usan rutas individuales por `slug`. Las noticias de muestra están rotuladas como ejemplo: al publicar noticias reales, actualizar la presentación de estado y fecha en `NewsCards` y `NewsDetail`, además de los datos.
+Para cambiar la portada, añadir el archivo a `public/images/` y modificar `site.hero`. Para añadir un miembro o patrocinador, usar los tipos `Member` y `Sponsor` de `site.ts`. Las noticias también usan rutas individuales por `slug`. Las noticias de muestra están rotuladas como ejemplo: al publicar noticias reales, actualizar la presentación de estado y fecha en `NewsCards` y `NewsDetail`, además de los datos.
 
 Conservar cambios: solicitar modificaciones concretas en este chat; se puede continuar sobre este mismo código y Site sin reconstruir el proyecto. El ID de alojamiento está en `.openai/hosting.json` y debe preservarse.
 
@@ -51,3 +51,6 @@ Consultar `ANALISIS-REFERENCIA.md` y `VERIFICACION.md` para decisiones y alcance
 
 ## Recursos UMS
 `brand/official/` conserva los 13 originales. `brand/inventory.json` registra dimensiones y hashes. `public/logos/ums/` contiene las variantes de uso web, el favicon y la tarjeta social. Los PNG son opacos y no se alteraron sus colores. La identidad anterior se conserva solo como archivo histórico. Los tokens `--wine` iniciales se migraron a `--accent`.
+
+## Sección retirada
+Se eliminaron Monoplazas, las fichas individuales, su bloque de portada y sus accesos en navegación y pie. Las rutas antiguas muestran la página no encontrada.
