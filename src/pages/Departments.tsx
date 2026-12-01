@@ -1,0 +1,5 @@
+import {useState} from 'react';
+import {Plus,Minus} from 'lucide-react';
+import {PageHero,Pending} from '../components/UI';
+import {departments} from '../data/site';
+export default function Departments(){const [active,setActive]=useState<number|null>(0);return <><PageHero eyebrow="Departamentos" title="PRECISIÓN EN CADA ÁREA." text="Sistemas distintos. Una misma máquina. Conoce las disciplinas que pueden dar forma al proyecto."/><section className="section"><div className="container narrow"><Pending>Organización propuesta y editable. Departamentos y responsabilidades sujetos a confirmación.</Pending><div className="accordion">{departments.map(d=><article key={d.id}><button aria-expanded={active===d.id} aria-controls={`dept-${d.id}`} onClick={()=>setActive(active===d.id?null:d.id)}><h2>{d.name}</h2>{active===d.id?<Minus/>:<Plus/>}</button>{active===d.id&&<div id={`dept-${d.id}`}><h3>{d.tagline}</h3><p>{d.description}</p><p className="pending">Liderazgo, integrantes y proyectos por definir.</p></div>}</article>)}</div></div></section></>}

@@ -1,0 +1,9 @@
+import { motion, useReducedMotion, useInView, animate } from 'motion/react';
+import {useEffect,useRef,useState,type ReactNode} from 'react';
+import {Link} from 'react-router-dom';
+export function Reveal({children,className=''}:{children:ReactNode;className?:string}){const reduced=useReducedMotion();return <motion.div className={className} initial={reduced?false:{opacity:0,y:22}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.12}} transition={{duration:.55}}>{children}</motion.div>}
+export function Button({to,children,outline=false}:{to:string;children:ReactNode;outline?:boolean}){return <Link className={`button ${outline?'outline':''}`} to={to}>{children}</Link>}
+export function SectionTitle({eyebrow,title,children}:{eyebrow:string;title:string;children?:ReactNode}){return <div className="section-title"><div><p className="eyebrow">{eyebrow}</p><h2>{title}</h2></div>{children}</div>}
+export function PageHero({eyebrow,title,text}:{eyebrow:string;title:string;text:string}){return <section className="page-hero"><div className="container"><Link className="breadcrumb" to="/">Inicio</Link><span className="breadcrumb"> / {eyebrow}</span><Reveal><p className="eyebrow">UMS · UNI MOTORSPORT / {eyebrow}</p><h1>{title}</h1><p className="lead">{text}</p></Reveal></div></section>}
+export function Pending({children}:{children:ReactNode}){return <p className="pending">{children}</p>}
+export function Count({value}:{value:number}){const ref=useRef<HTMLSpanElement>(null);const seen=useInView(ref,{once:true});const reduced=useReducedMotion();const [number,setNumber]=useState(0);useEffect(()=>{if(!seen)return;const c=animate(0,value,{duration:reduced?0:1.3,onUpdate:v=>setNumber(Math.round(v))});return ()=>c.stop()},[seen,value,reduced]);return <span ref={ref}>{number.toString().padStart(2,'0')}</span>}

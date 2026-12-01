@@ -1,0 +1,33 @@
+/* Source: brand/official/1.png. Hierarchy is an implementation choice, not a supplied rule. */
+:root{
+ --brand-black:#050505;
+ --brand-carbon:#111113;
+ --brand-silver:#B8BAB7;
+ --brand-crimson:#711610;
+ --brand-white:#F4F4F1;
+ /* PNG artwork backgrounds sampled without changing the official assets. */
+ --logo-background:#010101;
+ --logo-light-background:#F3F1ED;
+ --font-body:Arial,Helvetica,sans-serif;
+ --font-display:'Arial Narrow',Impact,Arial,sans-serif;
+ --accent:var(--brand-crimson);
+ --accent-hover:var(--brand-carbon);
+ --ink:var(--brand-carbon);
+ --paper:var(--brand-white);
+ --muted:var(--surface-soft);
+ --text:var(--brand-carbon);
+ --subtle:var(--text-muted);
+ --surface-soft:color-mix(in srgb,var(--brand-silver) 15%,var(--brand-white));
+ --text-muted:color-mix(in srgb,var(--brand-carbon) 67%,var(--brand-white));
+ --line:color-mix(in srgb,var(--brand-carbon) 20%,var(--brand-white));
+ --line-dark:color-mix(in srgb,var(--brand-white) 16%,transparent);
+ --accent-wash:color-mix(in srgb,var(--brand-crimson) 30%,transparent);
+ --black-20:color-mix(in srgb,var(--brand-black) 20%,transparent);
+ --black-44:color-mix(in srgb,var(--brand-black) 44%,transparent);
+ --black-67:color-mix(in srgb,var(--brand-black) 67%,transparent);
+ --black-87:color-mix(in srgb,var(--brand-black) 87%,transparent);
+ --black-90:color-mix(in srgb,var(--brand-black) 90%,transparent);
+ --shadow-color:color-mix(in srgb,var(--brand-black) 24%,transparent);
+ --max:1320px;
+ font-family:var(--font-body);color:var(--text);background:var(--paper);font-synthesis:none;
+}
