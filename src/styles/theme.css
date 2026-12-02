@@ -55,8 +55,8 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 /* Hero video and mission media layout */
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .hero .hero-shade{background:linear-gradient(90deg,var(--black-90) 0%,var(--black-67) 40%,var(--black-20) 76%),linear-gradient(0deg,var(--black-67),transparent 35%);pointer-events:none}
-.hero-video-toggle{position:absolute;z-index:4;top:22px;right:24px;display:flex;align-items:center;gap:8px;color:var(--brand-white);background:var(--black-67);border:1px solid var(--brand-silver);padding:10px 14px;min-height:44px;font-size:.8rem;letter-spacing:.04em}
-.hero-video-toggle:hover{background:var(--brand-crimson)}
+
+
 .mission-layout{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(35px,5vw,75px)}
 .mission-video-slot{aspect-ratio:16/9;background:var(--brand-black);border:1px solid var(--line-dark);position:relative;overflow:hidden}
 .mission-video-slot video{display:block;width:100%;height:100%;object-fit:contain}
@@ -64,5 +64,5 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .video-frame-icon{font-size:3rem;line-height:1;margin-bottom:20px}.mission-video-placeholder p{font-size:.875rem;letter-spacing:.17em;margin:0 0 8px}.mission-video-placeholder>span:last-child{font-size:.875rem}
 .mission-layout h2{font-size:clamp(2.6rem,4.6vw,5rem);line-height:1.02}
 .competition-intro h2{font-size:clamp(3.2rem,6.5vw,6.2rem);line-height:1;letter-spacing:-.045em}
-@media(max-width:850px){.mission-layout{grid-template-columns:1fr}.mission-layout h2{font-size:clamp(3rem,8vw,5rem)}.hero-video-toggle{top:auto;bottom:62px;right:24px}}
-@media(max-width:600px){.hero-video{object-position:62% center}.hero-video-toggle{font-size:.75rem}.mission-statement{padding-block:55px}.mission-video-placeholder{padding:20px}}
+@media(max-width:850px){.mission-layout{grid-template-columns:1fr}.mission-layout h2{font-size:clamp(3rem,8vw,5rem)}}
+@media(max-width:600px){.hero-video{object-position:62% center}.mission-statement{padding-block:55px}.mission-video-placeholder{padding:20px}}
