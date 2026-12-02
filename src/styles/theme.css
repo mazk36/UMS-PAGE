@@ -32,3 +32,22 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 
 /* Layla V-1 presentation */
 .hero{height:auto;min-height:620px;max-height:none}.hero-content{min-height:620px;justify-content:flex-start;padding-top:65px;padding-bottom:95px}.hero h1{font-size:clamp(3.4rem,7.4vw,7rem)}.hero-sub{max-width:540px;font-size:1.15rem}.race-ticker{overflow:hidden;background:var(--brand-carbon);color:var(--brand-white);border-block:1px solid var(--brand-crimson);padding:18px 0}.race-ticker>div{display:flex;width:max-content;animation:race-scroll 28s linear infinite}.race-ticker span{white-space:nowrap;font-size:1rem;font-weight:800;letter-spacing:.12em}.race-ticker:hover>div{animation-play-state:paused}@keyframes race-scroll{to{transform:translateX(-50%)}}.team-stats{background:var(--brand-crimson);color:var(--brand-white);padding:65px 0}.team-stats>.container{display:grid;grid-template-columns:1.7fr 1fr 1fr 1.2fr;gap:30px;align-items:center;text-align:center}.team-stats strong{display:block;font-size:clamp(2rem,3.7vw,3.5rem);font-weight:900;line-height:1.1;font-style:italic;margin-bottom:14px}.team-stats span{display:block;font-size:.875rem;text-transform:uppercase;letter-spacing:.08em;line-height:1.6}.team-ambition{border-right:1px solid var(--brand-silver);padding-right:30px}.team-ambition strong{font-size:2.3rem}.team-stats>.container>div:last-child strong{font-size:2rem}@media(max-width:850px){.hero-content{padding-top:42px}.team-stats>.container{grid-template-columns:1fr 1fr}.team-ambition{border-right:0;padding-right:0}.hero-car{top:170px}}@media(max-width:600px){.hero,.hero-content{min-height:780px}.hero-content{padding-top:35px}.hero-car{top:360px}.hero-sub{font-size:1rem}.team-stats>.container{grid-template-columns:1fr;gap:40px}.team-ambition{padding-bottom:30px;border-bottom:1px solid var(--brand-silver)}}@media(prefers-reduced-motion:reduce){.race-ticker>div{animation:none}}
+
+/* Seamless, luminous race ribbon and team introduction */
+.race-ticker{padding:23px 0;line-height:1.7;mask-image:linear-gradient(90deg,transparent,#000 2%,#000 98%,transparent)}
+.race-ticker .race-ticker-track{display:flex;width:max-content;animation:race-scroll 14s linear infinite;will-change:transform}
+.race-ticker .race-ticker-group{display:flex;align-items:center;flex:none;min-width:100vw;width:max-content;gap:3.5rem;padding-right:3.5rem;justify-content:space-around}
+.race-ticker .race-ticker-item{display:flex;align-items:center;flex:none;gap:3.5rem;font-size:1.05rem;line-height:1.8;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-white);text-shadow:0 0 7px color-mix(in srgb,var(--brand-white) 65%,transparent),0 0 18px color-mix(in srgb,var(--brand-white) 25%,transparent)}
+.race-ticker-item b{font-size:1.15rem;color:var(--brand-silver);font-weight:400}
+.race-ticker:hover>.race-ticker-track,.race-ticker:focus-within>.race-ticker-track{animation-play-state:paused}
+.mission-statement{padding-block:90px;border-bottom:1px solid var(--line-dark)}
+.mission-statement .eyebrow{font-size:1rem;letter-spacing:.2em;border-bottom:2px solid var(--brand-silver);padding-bottom:20px;margin-bottom:30px}
+.mission-statement h2{text-transform:uppercase;max-width:1100px;font-size:clamp(3rem,7.5vw,7rem);line-height:.98;margin:0;letter-spacing:-.045em}
+.competition-intro{align-items:center;gap:clamp(35px,5vw,70px)}
+.competition-intro p:not(.eyebrow){font-size:1rem;line-height:1.8}
+.competition-photo{margin:0;min-width:0}
+.competition-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;filter:grayscale(1);border-bottom:3px solid var(--brand-crimson)}
+.competition-photo figcaption{font-size:.875rem;color:var(--brand-silver);letter-spacing:.1em;text-transform:uppercase;padding-top:14px}
+@media(max-width:850px){.competition-intro{grid-template-columns:1fr}.competition-photo{max-width:720px;width:100%}.mission-statement{padding-block:65px}}
+@media(max-width:600px){.race-ticker .race-ticker-group,.race-ticker .race-ticker-item{gap:2.5rem}.race-ticker .race-ticker-group{padding-right:2.5rem}.race-ticker .race-ticker-item{font-size:.9rem}.mission-statement h2{font-size:clamp(2.8rem,12vw,4rem)}}
+@media(prefers-reduced-motion:reduce){.race-ticker .race-ticker-track{animation:none;will-change:auto}}
