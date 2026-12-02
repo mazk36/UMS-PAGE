@@ -94,6 +94,7 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .partners-hero::before{z-index:0;background-image:var(--partners-image);background-size:cover;background-position:center;filter:grayscale(1);transform:scale(1.015)}
 .partners-hero::after{z-index:1;background:linear-gradient(90deg,rgba(5,5,5,.92),rgba(5,5,5,.56) 65%,rgba(5,5,5,.4)),linear-gradient(0deg,rgba(5,5,5,.38),transparent 55%)}
 .partners-hero .container{position:relative;z-index:2}
+.partners-hero-cta{margin-top:22px}
 .why-partner{background:var(--brand-crimson);color:var(--brand-white);padding:clamp(58px,7vw,96px) 0 82px}
 .why-partner>.container>.eyebrow{color:var(--brand-white);font-size:.95rem;letter-spacing:.16em;margin-bottom:20px}
 .why-partner h2{font-family:var(--font-participation);font-weight:400;font-size:clamp(3.4rem,8.6vw,8rem);line-height:.98;letter-spacing:-.025em;margin:0 0 48px;overflow-wrap:normal}
@@ -129,7 +130,7 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 @media(max-width:480px){.sponsors-showcase-intro h2{font-size:clamp(2.25rem,11vw,3.5rem)}.sponsor-bronze-grid{grid-template-columns:1fr}.sponsor-logo-card{min-height:210px}}
 
 /* Final partner invitation, based on the reference layout and UMS colors. */
-.partner-invitation{background:var(--brand-crimson);color:var(--brand-white);padding:clamp(62px,7vw,96px) 0 72px;border-top:3px solid var(--brand-black)}
+.partner-invitation{background:var(--brand-crimson);color:var(--brand-white);padding:clamp(62px,7vw,96px) 0 72px;border-top:3px solid var(--brand-black);scroll-margin-top:100px}
 .partner-invitation-copy{max-width:920px;border-top:5px solid var(--brand-white);padding-top:23px;margin-bottom:34px}
 .partner-invitation-copy .eyebrow{color:var(--brand-white);font-size:.9rem;letter-spacing:.16em;margin-bottom:18px}
 .partner-invitation h2{font-family:var(--font-participation);font-weight:400;font-size:clamp(3.2rem,7vw,6.4rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 22px;overflow-wrap:normal}

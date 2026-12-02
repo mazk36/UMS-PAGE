@@ -72,7 +72,7 @@ function SponsorsShowcase(){
 }
 
 function PartnerInvitation(){
-  return <section className="partner-invitation" aria-labelledby="partner-invitation-title">
+  return <section className="partner-invitation" id="colaborar" aria-labelledby="partner-invitation-title">
     <div className="container">
       <div className="partner-invitation-copy">
         <p className="eyebrow">CONSTRUYAMOS ESTE RETO JUNTOS</p>
@@ -102,6 +102,7 @@ export default function Sponsors(){
         <p className="eyebrow">UNI MOTORSPORT / PATROCINADORES</p>
         <h1>CON LA AYUDA DE NUESTROS <span>PARTNERS</span></h1>
         <p className="lead">Nada de esto sería posible sin ustedes.</p>
+        <a className="button partners-hero-cta" href="#colaborar">Quiero colaborar</a>
       </div>
     </section>
     <WhyPartner/>
