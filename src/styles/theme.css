@@ -240,3 +240,10 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 /* Tamaño del titular restaurado por dirección artística. */
 .racing-hero h1{font-size:clamp(2rem,3.5vw,3.35rem);max-width:1150px}
 @media(max-width:850px){.racing-hero h1{font-size:clamp(1.8rem,5.7vw,2.7rem);max-width:850px}}
+/* Barra un 20 % más delgada y con un centímetro adicional arriba. */
+#root>header{padding-top:46px}
+#root>header .nav-wrap{height:61px}
+#root>header .nav-wrap>a:first-child{padding-block:5px}
+#root>header .logo{width:125px}
+#root>header nav .nav-join{padding:11px 18px!important}
+@media(max-width:850px){#root>header{padding-top:44px}#root>header .nav-wrap{height:54px}#root>header .logo{width:110px}#root>header nav{top:54px;max-height:calc(100dvh - 110px)}}
