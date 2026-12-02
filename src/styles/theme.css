@@ -247,3 +247,6 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 #root>header .logo{width:125px}
 #root>header nav .nav-join{padding:11px 18px!important}
 @media(max-width:850px){#root>header{padding-top:44px}#root>header .nav-wrap{height:54px}#root>header .logo{width:110px}#root>header nav{top:54px;max-height:calc(100dvh - 110px)}}
+/* Ajuste final de posición vertical de la barra. */
+#root>header{padding-top:8px}
+@media(max-width:850px){#root>header{padding-top:6px}}
