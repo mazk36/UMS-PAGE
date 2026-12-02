@@ -79,6 +79,7 @@ function SignaturesCampaign(){
         <h2 id="signatures-campaign-title">200 FIRMAS</h2>
         <p className="signatures-campaign-lead">Por S/ 35, tu nombre puede ir en el auto.</p>
         <p>Queremos reunir 200 apoyos para impulsar Layla V-1. Iremos agregando aquí los nombres y firmas de quienes se sumen a esta iniciativa.</p>
+        <a className="button signatures-campaign-cta" href="#donaciones">Aportar S/ 35</a>
       </div>
       <div className="signatures-board" aria-label="Espacio para los nombres y firmas de los colaboradores">
         <div className="signatures-board-head"><span>NOMBRE</span><span>FIRMA</span></div>
@@ -114,12 +115,12 @@ function PartnerInvitation(){
 }
 
 function GeneralDonations(){
-  return <section className="general-donations" aria-labelledby="general-donations-title">
+  return <section className="general-donations" id="donaciones" aria-labelledby="general-donations-title">
     <div className="container general-donations-grid">
       <div className="general-donations-copy">
         <p className="eyebrow">CADA APORTE SUMA</p>
         <h2 id="general-donations-title">DONACIONES</h2>
-        <p>Si quieres apoyar el proyecto, puedes donar el monto que gustes mediante Yape.</p>
+        <p>Usa el QR de Yape para aportar S/ 35 a la campaña de firmas o donar el monto que prefieras.</p>
         <p className="general-donations-thanks">Gracias a todas las personas que, aun sin poder aportar grandes sumas, nos dan su granito de arena para sacar este proyecto adelante. Cada apoyo cuenta y nos impulsa a seguir construyendo.</p>
       </div>
       <figure className="donation-qr-card">
