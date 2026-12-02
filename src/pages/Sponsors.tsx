@@ -124,7 +124,7 @@ function GeneralDonations(){
         <p className="general-donations-thanks">Gracias a todas las personas que, aun sin poder aportar grandes sumas, nos dan su granito de arena para sacar este proyecto adelante. Cada apoyo cuenta y nos impulsa a seguir construyendo.</p>
       </div>
       <figure className="donation-qr-card">
-        <img src={asset('/images/donations/yape-qr.png')} alt="Código QR de Yape para realizar donaciones a UNI Motorsport"/>
+        <img src={asset('/images/donations/yape-qr-hq.png')} alt="Código QR de Yape para realizar donaciones a UNI Motorsport"/>
         <figcaption>Escanea el código con Yape</figcaption>
       </figure>
     </div>
