@@ -250,3 +250,5 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 /* Ajuste final de posición vertical de la barra. */
 #root>header{padding-top:8px}
 @media(max-width:850px){#root>header{padding-top:6px}}
+#root>header{padding-top:27px}
+@media(max-width:850px){#root>header{padding-top:25px}}
