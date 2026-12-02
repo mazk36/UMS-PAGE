@@ -107,10 +107,5 @@ export default function Sponsors(){
     <WhyPartner/>
     <SponsorsShowcase/>
     <PartnerInvitation/>
-    <section className="partner-dossier-section">
-      <div className="container">
-        <div className="download-panel"><h3>Dossier de colaboración</h3><p>Descarga una guía provisional con los apartados que completaremos junto al equipo. El dossier comercial oficial está pendiente.</p><a className="button" href={asset('/documents/guia-colaboracion.txt')} download>Descargar guía provisional</a></div>
-      </div>
-    </section>
   </>;
 }
