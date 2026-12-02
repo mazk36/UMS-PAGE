@@ -236,3 +236,7 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .racing-hero-content{max-width:none;padding-left:28px;padding-right:28px;padding-bottom:28px}
 .racing-hero h1{max-width:900px;font-size:clamp(1.5rem,2.625vw,2.5125rem);line-height:1.06}
 @media(max-width:850px){.racing-hero-content{padding-left:20px;padding-right:20px;padding-bottom:24px}.racing-hero h1{font-size:clamp(1.35rem,4.275vw,2.025rem);max-width:650px}}
+
+/* Tamaño del titular restaurado por dirección artística. */
+.racing-hero h1{font-size:clamp(2rem,3.5vw,3.35rem);max-width:1150px}
+@media(max-width:850px){.racing-hero h1{font-size:clamp(1.8rem,5.7vw,2.7rem);max-width:850px}}
