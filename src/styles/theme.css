@@ -134,7 +134,7 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .partner-invitation-copy{max-width:920px;border-top:5px solid var(--brand-white);padding-top:23px;margin-bottom:34px}
 .partner-invitation-copy .eyebrow{color:var(--brand-white);font-size:.9rem;letter-spacing:.16em;margin-bottom:18px}
 .partner-invitation h2{font-family:var(--font-participation);font-weight:400;font-size:clamp(3.2rem,7vw,6.4rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 22px;overflow-wrap:normal}
-.partner-invitation-copy>p:last-child{max-width:62ch;font-size:1.1rem;line-height:1.6;color:var(--brand-white);margin:0}
+.partner-invitation-description{max-width:62ch;font-size:1.1rem;line-height:1.6;color:var(--brand-white);margin:0}
 .partner-invitation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-bottom:34px}
 .partner-invitation-grid article{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:16px;min-width:0;border-top:5px solid var(--brand-white);padding-top:20px}
 .partner-invitation-icon{width:44px;height:44px;display:grid;place-items:center;background:var(--brand-white);color:var(--brand-crimson)}
@@ -143,7 +143,7 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .partner-invitation>.container>.button{background:var(--brand-white);border-color:var(--brand-white);color:var(--brand-crimson);padding:17px 30px;min-height:57px}
 .partner-invitation>.container>.button:hover{background:var(--brand-carbon);border-color:var(--brand-carbon);color:var(--brand-white)}
 @media(max-width:900px){.partner-invitation-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.partner-invitation h2{font-size:clamp(3.1rem,8.4vw,5.5rem)}}
-@media(max-width:600px){.partner-invitation{padding:52px 0 60px}.partner-invitation-copy{padding-top:19px;margin-bottom:30px}.partner-invitation-copy .eyebrow{font-size:.78rem}.partner-invitation h2{font-size:clamp(2.7rem,10.5vw,4.2rem);line-height:1.04}.partner-invitation-copy>p:last-child{font-size:1rem}.partner-invitation-grid{grid-template-columns:1fr;gap:22px;margin-bottom:30px}.partner-invitation-grid article{padding-top:17px}.partner-invitation-grid h3{font-size:1.65rem}}
+@media(max-width:600px){.partner-invitation{padding:52px 0 60px}.partner-invitation-copy{padding-top:19px;margin-bottom:30px}.partner-invitation-copy .eyebrow{font-size:.78rem}.partner-invitation h2{font-size:clamp(2.7rem,10.5vw,4.2rem);line-height:1.04}.partner-invitation-description{font-size:1rem}.partner-invitation-grid{grid-template-columns:1fr;gap:22px;margin-bottom:30px}.partner-invitation-grid article{padding-top:17px}.partner-invitation-grid h3{font-size:1.65rem}}
 
 /* Team introduction hero, using the original UMS group photo in monochrome. */
 .team-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(600px,calc(100svh - 90px),820px);overflow:hidden;background:var(--brand-black);color:var(--brand-white);border-top:3px solid var(--brand-crimson)}
@@ -156,3 +156,29 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .team-hero-description{max-width:760px;border-left:4px solid var(--brand-crimson);padding-left:18px;color:var(--brand-white);font-size:clamp(1.05rem,1.55vw,1.3rem);line-height:1.6;text-shadow:0 1px 12px var(--brand-black);margin:0}
 @media(max-width:850px){.team-hero{min-height:680px}.team-hero-image{object-position:center 46%}.team-hero-shade{background:linear-gradient(90deg,rgba(5,5,5,.78),rgba(5,5,5,.46)),linear-gradient(0deg,rgba(5,5,5,.6),transparent 70%)}}
 @media(max-width:600px){.team-hero{min-height:calc(100svh - 76px)}.team-hero .container{padding-block:70px 78px}.team-hero .eyebrow{font-size:.75rem;margin-bottom:18px}.team-hero h1{font-size:clamp(4rem,17vw,5.2rem);margin-bottom:23px}.team-hero-description{font-size:1rem;padding-left:14px}}
+
+
+/* Community support and donation sections on the sponsors page. */
+.signatures-campaign{padding:clamp(64px,7vw,96px) 0;background:var(--brand-white);color:var(--brand-black)}
+.signatures-campaign-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,82px);align-items:center}
+.signatures-campaign .eyebrow{color:var(--brand-crimson);margin-bottom:16px}
+.signatures-campaign h2{font-family:var(--font-participation);font-size:clamp(3.2rem,7vw,6rem);font-weight:400;line-height:.98;letter-spacing:-.02em;color:var(--brand-crimson);margin:0 0 22px}
+.signatures-campaign-lead{font-size:clamp(1.3rem,2.2vw,1.8rem);line-height:1.3;font-weight:750;margin:0 0 14px}
+.signatures-campaign-copy>p:last-child{margin:0;color:var(--subtle)}
+.signatures-board{background:var(--muted);border-top:4px solid var(--brand-crimson);padding:24px 28px;min-height:245px}
+.signatures-board-head{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:12px;border-bottom:1px solid rgba(20,20,20,.2);font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--brand-crimson)}
+.signatures-board-head span:last-child{text-align:right}
+.signatures-board-empty{min-height:165px;display:grid;place-items:center;text-align:center;color:var(--subtle);padding:20px;border-bottom:1px dashed rgba(20,20,20,.18)}
+.signatures-board-empty p{max-width:36ch;margin:0}
+.partner-invitation-signature{max-width:62ch;margin:18px 0 0;padding-left:15px;border-left:3px solid var(--brand-white);font-size:1.05rem;font-weight:750;line-height:1.5;color:var(--brand-white)}
+.general-donations{padding:clamp(64px,7vw,96px) 0;background:var(--brand-black);color:var(--brand-white);border-top:3px solid var(--brand-crimson)}
+.general-donations-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.68fr);gap:clamp(36px,7vw,100px);align-items:center}
+.general-donations .eyebrow{color:var(--brand-silver);margin-bottom:16px}
+.general-donations h2{font-family:var(--font-participation);font-size:clamp(3.2rem,7vw,6rem);font-weight:400;line-height:.98;letter-spacing:-.02em;margin:0 0 22px}
+.general-donations-copy>p{font-size:1.05rem;line-height:1.65}
+.general-donations-thanks{margin-top:24px;padding-left:16px;border-left:3px solid var(--brand-crimson);color:var(--brand-silver)}
+.donation-qr-card{width:min(100%,360px);justify-self:center;margin:0;padding:20px;background:var(--brand-white);color:var(--brand-black);text-align:center}
+.donation-qr-card img{width:min(100%,320px);height:auto;margin:0 auto;object-fit:contain}
+.donation-qr-card figcaption{padding-top:13px;font-size:.9rem;font-weight:750;letter-spacing:.04em}
+@media(max-width:850px){.signatures-campaign-grid,.general-donations-grid{grid-template-columns:1fr}.signatures-board{min-height:220px}.donation-qr-card{width:min(100%,340px)}}
+@media(max-width:600px){.signatures-campaign,.general-donations{padding-block:58px}.signatures-campaign h2,.general-donations h2{font-size:clamp(3rem,15vw,4rem)}.signatures-board{padding:18px}.partner-invitation-signature{font-size:1rem}}
