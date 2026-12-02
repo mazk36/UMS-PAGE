@@ -11,6 +11,26 @@ const partnerBenefits=[
   {icon:Handshake,title:'UNA META COMPARTIDA',text:'Ayúdanos a abrir camino para que más ingeniería peruana llegue a la competencia internacional.'},
 ];
 
+function WhyPartner(){
+  return <section className="why-partner" aria-labelledby="why-partner-title">
+    <div className="container">
+      <p className="eyebrow">01 / PARA EMPRESAS</p>
+      <h2 id="why-partner-title">¿POR QUÉ COLABORAR?</h2>
+      <div className="why-partner-grid">
+        {partnerBenefits.map(({icon,title,text})=>{
+          const Icon=icon;
+          return <article key={title}>
+            <div className="why-partner-icon"><Icon aria-hidden="true" size={23} strokeWidth={2.4}/></div>
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </article>;
+        })}
+      </div>
+      <Button to="/contacto?interes=empresa">Conversemos</Button>
+    </div>
+  </section>;
+}
+
 export default function Sponsors(){
   const partnerImageStyle={'--partners-image':`url("${asset('/images/partners/uni-campus.png')}")`} as CSSProperties;
 
@@ -22,6 +42,7 @@ export default function Sponsors(){
         <p className="lead">Nada de esto sería posible sin ustedes.</p>
       </div>
     </section>
+    <WhyPartner/>
     <section className="section">
       <div className="container">
         {sponsors.length?sponsors.map(s=><a href={s.url} key={s.name} target="_blank" rel="noreferrer"><img src={s.logo} alt={s.name}/></a>):<>
@@ -33,23 +54,6 @@ export default function Sponsors(){
           <div><p>Podemos explorar colaboraciones en materiales, manufactura, herramientas, formación o apoyo al proyecto.</p><p>La visibilidad de marca, las actividades conjuntas y cualquier contraprestación se definirán en un acuerdo específico.</p><Button to="/contacto?interes=empresa">Hablemos de colaboración</Button></div>
         </div>
         <div className="download-panel"><h3>Dossier de colaboración</h3><p>Descarga una guía provisional con los apartados que completaremos junto al equipo. El dossier comercial oficial está pendiente.</p><a className="button" href={asset('/documents/guia-colaboracion.txt')} download>Descargar guía provisional</a></div>
-      </div>
-    </section>
-    <section className="why-partner" aria-labelledby="why-partner-title">
-      <div className="container">
-        <p className="eyebrow">01 / PARA EMPRESAS</p>
-        <h2 id="why-partner-title">¿POR QUÉ COLABORAR?</h2>
-        <div className="why-partner-grid">
-          {partnerBenefits.map(({icon,title,text})=>{
-            const Icon=icon;
-            return <article key={title}>
-              <div className="why-partner-icon"><Icon aria-hidden="true" size={23} strokeWidth={2.4}/></div>
-              <h3>{title}</h3>
-              <p>{text}</p>
-            </article>;
-          })}
-        </div>
-        <Button to="/contacto?interes=empresa">Conversemos</Button>
       </div>
     </section>
   </>;
