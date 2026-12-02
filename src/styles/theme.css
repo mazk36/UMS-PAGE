@@ -147,13 +147,12 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 
 /* Team introduction hero, using the original UMS group photo in monochrome. */
 .team-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(600px,calc(100svh - 90px),820px);overflow:hidden;background:var(--brand-black);color:var(--brand-white);border-top:3px solid var(--brand-crimson)}
-.team-hero-image,.team-hero-shade,.team-hero-speedlines{position:absolute;inset:0;width:100%;height:100%}
+.team-hero-image,.team-hero-shade{position:absolute;inset:0;width:100%;height:100%}
 .team-hero-image{z-index:-2;object-fit:cover;object-position:center 44%;filter:grayscale(1)}
 .team-hero-shade{z-index:-1;background:linear-gradient(90deg,rgba(5,5,5,.86),rgba(5,5,5,.54) 58%,rgba(5,5,5,.34)),linear-gradient(0deg,rgba(5,5,5,.58),transparent 58%)}
-.team-hero-speedlines{z-index:0;inset:0 0 0 auto;width:clamp(100px,18vw,245px);background:repeating-linear-gradient(130deg,transparent 0 40px,var(--brand-crimson) 40px 66px);opacity:.48;mask-image:linear-gradient(90deg,transparent,#000)}
 .team-hero .container{position:relative;z-index:1;width:100%;padding-block:clamp(80px,12vh,140px)}
 .team-hero .eyebrow{color:var(--brand-white);font-size:.95rem;letter-spacing:.16em;margin-bottom:22px}
 .team-hero h1{font-family:var(--font-participation);font-weight:400;font-size:clamp(5rem,12vw,10.5rem);line-height:.92;letter-spacing:-.02em;color:var(--brand-white);margin:0 0 30px}
 .team-hero-description{max-width:760px;border-left:4px solid var(--brand-crimson);padding-left:18px;color:var(--brand-white);font-size:clamp(1.05rem,1.55vw,1.3rem);line-height:1.6;text-shadow:0 1px 12px var(--brand-black);margin:0}
 @media(max-width:850px){.team-hero{min-height:680px}.team-hero-image{object-position:center 46%}.team-hero-shade{background:linear-gradient(90deg,rgba(5,5,5,.78),rgba(5,5,5,.46)),linear-gradient(0deg,rgba(5,5,5,.6),transparent 70%)}}
-@media(max-width:600px){.team-hero{min-height:calc(100svh - 76px)}.team-hero .container{padding-block:70px 78px}.team-hero .eyebrow{font-size:.75rem;margin-bottom:18px}.team-hero h1{font-size:clamp(4rem,17vw,5.2rem);margin-bottom:23px}.team-hero-description{font-size:1rem;padding-left:14px}.team-hero-speedlines{width:80px;opacity:.35}}
+@media(max-width:600px){.team-hero{min-height:calc(100svh - 76px)}.team-hero .container{padding-block:70px 78px}.team-hero .eyebrow{font-size:.75rem;margin-bottom:18px}.team-hero h1{font-size:clamp(4rem,17vw,5.2rem);margin-bottom:23px}.team-hero-description{font-size:1rem;padding-left:14px}}

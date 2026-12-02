@@ -5,7 +5,6 @@ function TeamHero(){
   return <section className="team-hero" aria-labelledby="team-hero-title">
     <img className="team-hero-image" src={asset('/images/team/ums-team.png')} alt="Integrantes de UMS reunidos en UNICTEC 2026"/>
     <div className="team-hero-shade" aria-hidden="true"/>
-    <div className="team-hero-speedlines" aria-hidden="true"/>
     <div className="container">
       <p className="eyebrow">UMS / UNI MOTORSPORT</p>
       <h1 id="team-hero-title">EL EQUIPO</h1>
