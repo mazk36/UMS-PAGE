@@ -183,3 +183,5 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 @media(max-width:850px){.signatures-campaign-grid,.general-donations-grid{grid-template-columns:1fr}.signatures-board{min-height:220px}.donation-qr-card{width:min(100%,340px)}}
 @media(max-width:600px){.signatures-campaign,.general-donations{padding-block:58px}.signatures-campaign h2,.general-donations h2{font-size:clamp(3rem,15vw,4rem)}.signatures-board{padding:18px}.partner-invitation-signature{font-size:1rem}}
 .signatures-campaign-cta{margin-top:26px}
+
+.donation-qr-crop{position:relative;width:100%;aspect-ratio:590 / 565;overflow:hidden;background:white}.donation-qr-card .donation-qr-crop img{position:absolute;max-width:none;width:139.15%;height:auto;left:-19.49%;top:-69.03%;margin:0}
