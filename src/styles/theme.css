@@ -127,3 +127,21 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .sponsor-logo-card span{font-size:.9rem;font-weight:750;letter-spacing:.1em;text-align:center;text-transform:uppercase;color:var(--brand-white)}
 @media(max-width:760px){.sponsors-showcase{padding-block:64px}.sponsor-levels{margin-top:48px}.sponsor-bronze-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sponsor-logo-card{min-height:220px;padding:18px}.sponsor-logo-card img{width:140px;height:140px}}
 @media(max-width:480px){.sponsors-showcase-intro h2{font-size:clamp(2.25rem,11vw,3.5rem)}.sponsor-bronze-grid{grid-template-columns:1fr}.sponsor-logo-card{min-height:210px}}
+
+/* Final partner invitation, based on the reference layout and UMS colors. */
+.partner-invitation{background:var(--brand-crimson);color:var(--brand-white);padding:clamp(62px,7vw,96px) 0 72px;border-top:3px solid var(--brand-black)}
+.partner-invitation-copy{max-width:920px;border-top:5px solid var(--brand-white);padding-top:23px;margin-bottom:34px}
+.partner-invitation-copy .eyebrow{color:var(--brand-white);font-size:.9rem;letter-spacing:.16em;margin-bottom:18px}
+.partner-invitation h2{font-family:var(--font-participation);font-weight:400;font-size:clamp(3.2rem,7vw,6.4rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 22px;overflow-wrap:normal}
+.partner-invitation-copy>p:last-child{max-width:62ch;font-size:1.1rem;line-height:1.6;color:var(--brand-white);margin:0}
+.partner-invitation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-bottom:34px}
+.partner-invitation-grid article{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:16px;min-width:0;border-top:5px solid var(--brand-white);padding-top:20px}
+.partner-invitation-icon{width:44px;height:44px;display:grid;place-items:center;background:var(--brand-white);color:var(--brand-crimson)}
+.partner-invitation-grid h3{font-family:var(--font-participation);font-size:clamp(1.3rem,1.75vw,1.8rem);font-weight:400;line-height:1.12;letter-spacing:0;margin:0 0 8px}
+.partner-invitation-grid p{font-size:.95rem;line-height:1.6;color:var(--brand-white);margin:0}
+.partner-invitation>.container>.button{background:var(--brand-white);border-color:var(--brand-white);color:var(--brand-crimson);padding:17px 30px;min-height:57px}
+.partner-invitation>.container>.button:hover{background:var(--brand-carbon);border-color:var(--brand-carbon);color:var(--brand-white)}
+.partner-dossier-section{padding:58px 0;background:var(--brand-white)}
+.partner-dossier-section .download-panel{margin:0}
+@media(max-width:900px){.partner-invitation-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.partner-invitation h2{font-size:clamp(3.1rem,8.4vw,5.5rem)}}
+@media(max-width:600px){.partner-invitation{padding:52px 0 60px}.partner-invitation-copy{padding-top:19px;margin-bottom:30px}.partner-invitation-copy .eyebrow{font-size:.78rem}.partner-invitation h2{font-size:clamp(2.7rem,10.5vw,4.2rem);line-height:1.04}.partner-invitation-copy>p:last-child{font-size:1rem}.partner-invitation-grid{grid-template-columns:1fr;gap:22px;margin-bottom:30px}.partner-invitation-grid article{padding-top:17px}.partner-invitation-grid h3{font-size:1.65rem}.partner-dossier-section{padding:38px 0}}

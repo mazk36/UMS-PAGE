@@ -1,5 +1,5 @@
 import type {CSSProperties} from 'react';
-import {Cog, Flag, GraduationCap, Handshake} from 'lucide-react';
+import {Cog, Euro, Flag, GraduationCap, Handshake, Package, Wrench} from 'lucide-react';
 import {asset} from '../utils/asset';
 import {Button} from '../components/UI';
 
@@ -17,6 +17,12 @@ const bronzePartners=[
 ];
 
 const openPartnerLevels=['Platino','Oro','Plata'];
+
+const partnerWays=[
+  {icon:Euro,title:'APORTE ECONÓMICO',text:'Contribuye a cubrir materiales, fabricación, logística y la participación del equipo en competencia.'},
+  {icon:Package,title:'MATERIALES Y COMPONENTES',text:'Aporta piezas, materias primas o herramientas para el diseño y la construcción de Layla V-1.'},
+  {icon:Wrench,title:'SERVICIOS Y CONOCIMIENTO',text:'Comparte tecnología, software, ensayos o formación técnica con nuestros estudiantes.'},
+];
 
 function WhyPartner(){
   return <section className="why-partner" aria-labelledby="why-partner-title">
@@ -65,6 +71,28 @@ function SponsorsShowcase(){
   </section>;
 }
 
+function PartnerInvitation(){
+  return <section className="partner-invitation" aria-labelledby="partner-invitation-title">
+    <div className="container">
+      <div className="partner-invitation-copy">
+        <p className="eyebrow">CONSTRUYAMOS ESTE RETO JUNTOS</p>
+        <h2 id="partner-invitation-title">¿QUIERES SER PARTNER?</h2>
+        <p>Tu empresa puede impulsar el desarrollo de Layla V-1 y acompañar a UNI Motorsport en su camino hacia Formula SAE Brazil 2027.</p>
+      </div>
+      <div className="partner-invitation-grid">
+        {partnerWays.map(({icon,title,text})=>{
+          const Icon=icon;
+          return <article key={title}>
+            <div className="partner-invitation-icon"><Icon aria-hidden="true" size={22} strokeWidth={2.5}/></div>
+            <div><h3>{title}</h3><p>{text}</p></div>
+          </article>;
+        })}
+      </div>
+      <Button to="/contacto?interes=empresa">Contacto para empresas</Button>
+    </div>
+  </section>;
+}
+
 export default function Sponsors(){
   const partnerImageStyle={'--partners-image':`url("${asset('/images/partners/uni-campus.png')}")`} as CSSProperties;
 
@@ -78,12 +106,9 @@ export default function Sponsors(){
     </section>
     <WhyPartner/>
     <SponsorsShowcase/>
-    <section className="section">
+    <PartnerInvitation/>
+    <section className="partner-dossier-section">
       <div className="container">
-        <div className="split section-end">
-          <div><p className="eyebrow">UNA COLABORACIÓN CON PROPÓSITO</p><h2>SUMA TU EXPERIENCIA.</h2></div>
-          <div><p>Podemos explorar colaboraciones en materiales, manufactura, herramientas, formación o apoyo al proyecto.</p><p>La visibilidad de marca, las actividades conjuntas y cualquier contraprestación se definirán en un acuerdo específico.</p><Button to="/contacto?interes=empresa">Hablemos de colaboración</Button></div>
-        </div>
         <div className="download-panel"><h3>Dossier de colaboración</h3><p>Descarga una guía provisional con los apartados que completaremos junto al equipo. El dossier comercial oficial está pendiente.</p><a className="button" href={asset('/documents/guia-colaboracion.txt')} download>Descargar guía provisional</a></div>
       </div>
     </section>
