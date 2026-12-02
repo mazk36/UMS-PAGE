@@ -1,6 +1,6 @@
 import {asset} from '../utils/asset';
 import {brand} from './brand';
-export const site = {name:brand.name,university:'Universidad Nacional de Ingeniería',location:'Lima, Perú',tagline:brand.motto,email:null as string|null,instagram:null as string|null,linkedin:null as string|null,hero:asset('/images/cars/concept.svg'),notice:'Identidad UMS integrada · Contenido del equipo en preparación'};
+export const site = {name:brand.name,university:'Universidad Nacional de Ingeniería',location:'Lima, Perú',tagline:brand.motto,email:'Uni.motor.sport@uni.edu.pe',instagram:'https://www.instagram.com/uni_motorsport/',linkedin:null as string|null,whatsapp:'923 848 305',hero:asset('/images/cars/concept.svg'),notice:'Identidad UMS integrada · Contenido del equipo en preparación'};
 export const navigation = [{label:'Inicio',path:'/'},{label:'Nosotros',path:'/nosotros'},{label:'Patrocinadores',path:'/patrocinadores'},{label:'Contacto',path:'/contacto'}];
 export const departments = [
  ['Aerodinámica','El aire también forma parte del diseño.','Estudio del flujo, simulación CFD y desarrollo de superficies aerodinámicas.'],
