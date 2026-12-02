@@ -69,3 +69,19 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 
 .competition-photo img{transition:filter .45s ease}
 .competition-photo:hover img,.competition-photo:focus img,.competition-photo:focus-within img{filter:grayscale(0)}
+
+@font-face{font-family:'Anton UMS Display';src:url('../../public/fonts/anton-latin-400-normal.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+:root{--font-participation:'Anton UMS Display',Impact,'Arial Narrow',sans-serif}
+.participation-section{background:var(--brand-white);color:var(--brand-carbon);padding:55px 0 105px}
+.participation-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,5.3vw,80px)}
+.participation-grid article{border-top:6px solid var(--brand-crimson);padding-top:28px}
+.participation-grid h2{font-family:var(--font-participation);font-weight:400;font-style:normal;font-size:clamp(3rem,6.15vw,5.5rem);line-height:1.1;letter-spacing:-.025em;color:var(--brand-crimson);margin:0 0 24px;overflow-wrap:normal}
+.participation-grid article:first-child h2{white-space:nowrap}
+.participation-grid p{font-size:1.125rem;line-height:1.6;max-width:52ch;margin-bottom:32px}
+.participation-grid .button{padding:18px 30px;min-height:57px;font-size:.875rem;letter-spacing:.04em}
+.participation-grid .button.outline{border:3px solid var(--brand-crimson);color:var(--brand-crimson);padding:16px 30px}
+.participation-grid .button.outline:hover{background:var(--brand-crimson);color:var(--brand-white)}
+.participation-more{display:table;width:fit-content;max-width:100%;margin-top:25px;color:var(--brand-crimson);font-size:1rem;text-transform:uppercase;letter-spacing:.06em;border-bottom:2px solid var(--brand-crimson);line-height:1.7}
+.participation-more:hover{color:var(--brand-carbon);border-color:var(--brand-carbon)}
+@media(max-width:760px){.participation-section{padding:45px 0 65px}.participation-grid{grid-template-columns:1fr;gap:55px}.participation-grid h2{font-size:clamp(2.7rem,10vw,4.6rem)}.participation-grid p{font-size:1rem}.participation-grid article{padding-top:22px}.participation-grid .button{padding-inline:23px}.participation-grid .button.outline{padding-inline:21px}}
+@media(max-width:360px){.participation-grid article:first-child h2{white-space:normal}}

@@ -65,3 +65,6 @@ Rasgos observados: inclinación hacia delante, cortes angulares, trazos de veloc
 5. Elección oficial entre las variantes planas y metálicas si se desea cambiar la firma principal.
 
 Las fotografías, videos, integrantes, especificaciones y patrocinadores siguen pendientes tal como se acordó. No se modificó su contenido para esta integración de identidad.
+
+## Bloque de participación
+La sección «Únete al equipo / Colabora con nosotros» usa Anton, fuente de interfaz autoalojada bajo SIL Open Font License (licencia en `public/fonts/Anton-OFL.txt`). Es una elección editorial para aproximar la referencia, no una tipografía oficial suministrada de UMS.
