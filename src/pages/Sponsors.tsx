@@ -1,8 +1,7 @@
 import type {CSSProperties} from 'react';
 import {Cog, Flag, GraduationCap, Handshake} from 'lucide-react';
 import {asset} from '../utils/asset';
-import {Pending,Button} from '../components/UI';
-import {sponsors} from '../data/site';
+import {Button} from '../components/UI';
 
 const partnerBenefits=[
   {icon:Flag,title:'TU MARCA EN MOVIMIENTO',text:'Explora espacios de visibilidad en el monoplaza, la indumentaria y los canales del equipo, según el acuerdo.'},
@@ -10,6 +9,14 @@ const partnerBenefits=[
   {icon:Cog,title:'INGENIERÍA PUESTA A PRUEBA',text:'Conecta tus materiales, herramientas o tecnología con un proyecto universitario de diseño y fabricación.'},
   {icon:Handshake,title:'UNA META COMPARTIDA',text:'Ayúdanos a abrir camino para que más ingeniería peruana llegue a la competencia internacional.'},
 ];
+
+const bronzePartners=[
+  {name:'Nexora Executive',logo:'/images/partners/sponsors/nexora-executive.png',url:'https://www.instagram.com/nexora_executive/'},
+  {name:'Bravum Marketing',logo:'/images/partners/sponsors/bravum-marketing.png',url:'https://www.instagram.com/bravum_marketing/'},
+  {name:'Innovaxiones',logo:'/images/partners/sponsors/innovaxiones.png',url:'https://www.innovaxiones.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio'},
+];
+
+const openPartnerLevels=['Platino','Oro','Plata'];
 
 function WhyPartner(){
   return <section className="why-partner" aria-labelledby="why-partner-title">
@@ -31,6 +38,33 @@ function WhyPartner(){
   </section>;
 }
 
+function SponsorsShowcase(){
+  return <section className="sponsors-showcase" aria-labelledby="sponsors-showcase-title">
+    <div className="container">
+      <header className="sponsors-showcase-intro">
+        <p className="eyebrow">EL APOYO QUE NOS IMPULSA</p>
+        <h2 id="sponsors-showcase-title">NUESTROS PATROCINADORES</h2>
+        <p>Gracias a quienes hacen posible nuestro proyecto.</p>
+      </header>
+      <div className="sponsor-levels">
+        {openPartnerLevels.map(level=><section className="sponsor-level" key={level} aria-labelledby={`sponsor-level-${level.toLowerCase()}`}>
+          <div className="sponsor-level-heading"><h3 id={`sponsor-level-${level.toLowerCase()}`}>{level}</h3></div>
+          <p className="sponsor-level-empty">Sin patrocinadores por el momento.</p>
+        </section>)}
+        <section className="sponsor-level sponsor-level-bronze" aria-labelledby="sponsor-level-bronce">
+          <div className="sponsor-level-heading"><h3 id="sponsor-level-bronce">Bronce</h3></div>
+          <div className="sponsor-bronze-grid">
+            {bronzePartners.map(partner=><a className="sponsor-logo-card" key={partner.name} href={partner.url} target="_blank" rel="noreferrer">
+              <img src={asset(partner.logo)} alt={`Logotipo de ${partner.name}`}/>
+              <span>{partner.name}</span>
+            </a>)}
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>;
+}
+
 export default function Sponsors(){
   const partnerImageStyle={'--partners-image':`url("${asset('/images/partners/uni-campus.png')}")`} as CSSProperties;
 
@@ -43,12 +77,9 @@ export default function Sponsors(){
       </div>
     </section>
     <WhyPartner/>
+    <SponsorsShowcase/>
     <section className="section">
       <div className="container">
-        {sponsors.length?sponsors.map(s=><a href={s.url} key={s.name} target="_blank" rel="noreferrer"><img src={s.logo} alt={s.name}/></a>):<>
-          <div className="sponsor-slots tall">{['Principal','Tecnológico','Colaborador'].map(t=><div key={t}><span>{t}</span><p>Tu marca, aquí.</p></div>)}</div>
-          <Pending>Espacios reservados. No representan patrocinadores ni acuerdos existentes.</Pending>
-        </>}
         <div className="split section-end">
           <div><p className="eyebrow">UNA COLABORACIÓN CON PROPÓSITO</p><h2>SUMA TU EXPERIENCIA.</h2></div>
           <div><p>Podemos explorar colaboraciones en materiales, manufactura, herramientas, formación o apoyo al proyecto.</p><p>La visibilidad de marca, las actividades conjuntas y cualquier contraprestación se definirán en un acuerdo específico.</p><Button to="/contacto?interes=empresa">Hablemos de colaboración</Button></div>

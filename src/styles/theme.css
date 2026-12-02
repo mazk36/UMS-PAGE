@@ -106,3 +106,24 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .why-partner>.container>.button:hover{background:var(--brand-carbon);border-color:var(--brand-carbon);color:var(--brand-white)}
 @media(max-width:900px){.why-partner-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:38px}.why-partner h2{font-size:clamp(3.2rem,9vw,6rem)}}
 @media(max-width:600px){.partners-hero::before{background-position:58% center}.why-partner{padding:55px 0 62px}.why-partner h2{font-size:clamp(3rem,13vw,4.7rem);margin-bottom:38px}.why-partner-grid{grid-template-columns:1fr;gap:32px}.why-partner-grid article{padding-top:20px}.why-partner-grid h3{font-size:2rem}}
+
+/* UMS sponsor tiers and confirmed bronze partners. */
+.sponsors-showcase{background:var(--brand-black);color:var(--brand-white);padding:clamp(70px,8vw,108px) 0}
+.sponsors-showcase-intro{position:static;z-index:auto;text-align:center;margin:0 auto;max-width:1000px;background:transparent;border:0}
+.sponsors-showcase-intro .eyebrow{color:var(--brand-silver);margin-bottom:14px}
+.sponsors-showcase-intro h2{font-size:clamp(2.3rem,4.8vw,4.3rem);line-height:1.04;text-transform:uppercase;margin:0 auto 18px;letter-spacing:-.045em}
+.sponsors-showcase-intro>p:last-child{color:var(--brand-silver);font-size:1.15rem;margin:0 auto}
+.sponsor-levels{max-width:1200px;margin:64px auto 0}
+.sponsor-level+.sponsor-level{margin-top:35px;padding-top:30px;border-top:1px solid var(--line-dark)}
+.sponsor-level-heading{display:flex;align-items:center;justify-content:center;gap:24px;max-width:650px;margin:0 auto 18px}
+.sponsor-level-heading::before,.sponsor-level-heading::after{content:"";height:1px;background:var(--brand-crimson);flex:1}
+.sponsor-level-heading h3{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-silver);margin:0}
+.sponsor-level-empty{text-align:center;color:var(--brand-silver);font-size:.95rem;margin:0 auto}
+.sponsor-level-bronze .sponsor-level-heading h3{color:var(--brand-white)}
+.sponsor-bronze-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
+.sponsor-logo-card{display:flex;min-width:0;min-height:250px;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:25px;background:var(--brand-carbon);border:1px solid var(--line-dark);border-bottom:3px solid var(--brand-crimson);transition:transform .2s,border-color .2s,background .2s}
+.sponsor-logo-card:hover{transform:translateY(-4px);border-color:var(--brand-crimson);background:var(--brand-black)}
+.sponsor-logo-card img{width:150px;height:150px;object-fit:contain}
+.sponsor-logo-card span{font-size:.9rem;font-weight:750;letter-spacing:.1em;text-align:center;text-transform:uppercase;color:var(--brand-white)}
+@media(max-width:760px){.sponsors-showcase{padding-block:64px}.sponsor-levels{margin-top:48px}.sponsor-bronze-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sponsor-logo-card{min-height:220px;padding:18px}.sponsor-logo-card img{width:140px;height:140px}}
+@media(max-width:480px){.sponsors-showcase-intro h2{font-size:clamp(2.25rem,11vw,3.5rem)}.sponsor-bronze-grid{grid-template-columns:1fr}.sponsor-logo-card{min-height:210px}}
