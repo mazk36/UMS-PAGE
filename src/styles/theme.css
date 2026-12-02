@@ -224,3 +224,11 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 @media(max-width:850px){#root>header nav{background:#f3f1ed}}
 
 .racing-hero-content{justify-content:flex-end}.racing-hero h1{text-align:right}.racing-hero h1 em{display:inline;font-size:inherit;letter-spacing:inherit;line-height:inherit;margin:0;white-space:normal}
+
+/* Portada de pantalla completa con titular editorial compacto. */
+.racing-hero{height:100svh;min-height:640px;max-height:none}
+.racing-hero-content{justify-content:flex-start;align-items:flex-end;padding-bottom:64px;padding-top:110px}
+.racing-hero h1{max-width:850px;text-align:left;font-size:clamp(2rem,3.5vw,3.35rem);line-height:1.06;letter-spacing:-.035em}
+.racing-hero-images{background:#151310}
+.racing-hero-images img{width:100%;height:100%;object-fit:cover;object-position:center 8%}
+@media(max-width:850px){.racing-hero{height:100svh;min-height:600px}.racing-hero-content{padding-bottom:48px}.racing-hero h1{font-size:clamp(1.8rem,5.7vw,2.7rem);max-width:650px}.racing-hero-images img{object-position:center 10%}}
