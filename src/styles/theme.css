@@ -192,3 +192,16 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 @media(max-width:600px){.contact-hero{min-height:calc(100svh - 76px)}}
 
 .unitec-photo{width:100%;height:auto;display:block;border-left:5px solid var(--brand-crimson)}
+
+/* Navegación flotante UMS */
+#root>header{position:sticky;top:0;z-index:50;background:transparent;border:0;padding:14px clamp(12px,2.4vw,36px) 0;pointer-events:none}
+#root>header .nav-wrap{height:76px;max-width:1600px;margin:0 auto;padding:0 12px 0 0;background:var(--brand-white);box-shadow:0 8px 28px rgba(0,0,0,.24);gap:clamp(20px,3vw,48px);pointer-events:auto}
+#root>header .nav-wrap>a:first-child{align-self:stretch;display:flex;align-items:center;background:var(--brand-black);padding:8px 20px;flex-shrink:0}
+#root>header .logo{width:160px}
+#root>header nav{position:static;display:flex;flex:1;gap:clamp(18px,2.5vw,38px);color:var(--brand-carbon);background:transparent;padding:0;border:0;max-height:none;overflow:visible}
+#root>header nav>a:not(.nav-join){font-size:.9rem;font-weight:600;letter-spacing:.015em;text-transform:none;border:0;padding:10px 0;white-space:nowrap;position:relative}
+#root>header nav>a:not(.nav-join)::after{content:"";position:absolute;bottom:3px;left:0;right:0;height:2px;background:var(--brand-crimson);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+#root>header nav>a:not(.nav-join):hover::after,#root>header nav>a.active::after{transform:scaleX(1)}
+#root>header nav .nav-join{margin-left:auto;background:var(--brand-crimson);color:var(--brand-white);font-size:.8rem;letter-spacing:.06em;padding:15px 22px!important;white-space:nowrap}
+#root>header .menu-toggle{color:var(--brand-black)}
+@media(max-width:850px){#root>header{padding:10px 12px 0}#root>header .nav-wrap{height:68px;padding-right:12px;position:relative}#root>header .nav-wrap>a:first-child{padding:8px 14px}#root>header .logo{width:135px}#root>header nav{display:none;position:absolute;top:68px;left:0;right:0;max-height:calc(100dvh - 88px);overflow:auto;background:var(--brand-white);padding:16px 22px 22px;box-shadow:0 12px 24px rgba(0,0,0,.2);gap:4px}#root>header nav.is-open{display:flex;flex-direction:column;align-items:stretch}#root>header nav>a:not(.nav-join){font-size:1rem;padding:12px 0}#root>header nav .nav-join{display:block;margin:12px 0 0;text-align:center}#root>header .menu-toggle{display:grid;place-items:center}}
