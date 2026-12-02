@@ -54,3 +54,6 @@ Consultar `ANALISIS-REFERENCIA.md` y `VERIFICACION.md` para decisiones y alcance
 
 ## Sección retirada
 Se eliminaron Monoplazas, las fichas individuales, su bloque de portada y sus accesos en navegación y pie. Las rutas antiguas muestran la página no encontrada.
+
+## Actualización de contenido
+Noticias, sus artículos y el bloque «En el taller» se retiraron de la web y de la navegación. La fotografía del equipo se muestra en blanco y negro y recupera el color con hover o foco de teclado.
