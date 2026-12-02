@@ -218,3 +218,7 @@ footer{background:var(--logo-background);border-top:1px solid var(--line-dark)}f
 .racing-hero h1 em{font-style:normal;color:var(--brand-crimson);text-shadow:0 2px 12px #000}
 @media(max-width:850px){#root>header{padding:6px 8px 0}#root>header .logo{width:125px}.racing-hero{height:calc(100svh - 74px);min-height:520px}.racing-hero-content{min-height:0;padding-top:0;padding-bottom:60px}.racing-hero h1{font-size:clamp(2.3rem,8vw,4.5rem)}}
 @media(prefers-reduced-motion:reduce){.racing-hero-images img{transition:none}}
+/* Barra sobre el contenido y superficie acorde con el recurso oficial claro. */
+#root>header{position:fixed;left:0;right:0}
+#root>header .nav-wrap{background:#f3f1ed}
+@media(max-width:850px){#root>header nav{background:#f3f1ed}}
