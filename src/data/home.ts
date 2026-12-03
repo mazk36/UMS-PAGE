@@ -10,12 +10,12 @@ export const homeContent={
 };
 
 export const constructionStages=[
- {date:'DIC 2026',title:'Definir el rumbo',text:'Revisamos las reglas y decidimos cómo será nuestro auto.'},
- {date:'ENE 2027',title:'Dar forma al auto',text:'Mejoramos su estructura y elegimos los principales componentes.'},
- {date:'FEB 2027',title:'Preparar la construcción',text:'Comprobamos el diseño, preparamos los planos y conseguimos los materiales.'},
- {date:'MAR 2027',title:'Construir la estructura',text:'Armamos la base del auto y terminamos de diseñar sus sistemas.'},
- {date:'ABR 2027',title:'Fabricar las piezas',text:'Construimos los componentes y recibimos el motor y los neumáticos.'},
- {date:'MAY 2027',title:'Ensamblar el auto',text:'Unimos todas las piezas, conectamos los sistemas y encendemos el motor.'},
- {date:'JUN 2027',title:'Salir a pista',text:'Probamos el auto y ajustamos frenos, dirección y motor.'},
- {date:'JUL 2027',title:'Afinar cada detalle',text:'Volvemos a pista para mejorar el rendimiento y comprobar que todo funcione.'},
+ {date:'ENE – FEB 2026',title:'Definir el rumbo',text:'Analizamos el reglamento de Formula SAE y planificamos el proyecto completo.'},
+ {date:'ABR – OCT 2026',title:'Diseñar el auto',text:'Diseñamos el auto completo, pieza por pieza.'},
+ {date:'NOV – DIC 2026',title:'Comprobar y mejorar',text:'Probamos las piezas en computadora, corregimos errores y mejoramos el diseño.'},
+ {date:'ENE – MAR 2027',title:'Construir y ensamblar',text:'Fabricamos las piezas, armamos el auto y ponemos en marcha el motor.'},
+ {date:'ABR – MAY 2027',title:'Probar en pista',text:'Probamos el auto, ajustamos cada detalle y lo preparamos para competir.'},
+ {date:'1 JUN 2027',title:'Presentar nuestro auto',text:'Terminamos el auto y lo exhibimos al público.'},
+ {date:'28 JUN 2027',title:'Rumbo a Brasil',text:'Enviamos el auto a Brasil para la competencia.'},
+ {date:'28 JUL – 1 AGO 2027',title:'Competir en Brasil',text:'Llevamos el trabajo del equipo a la pista en Formula SAE Brazil.'},
 ];
