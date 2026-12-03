@@ -297,6 +297,6 @@ footer :focus-visible{outline-color:var(--brand-crimson)}
 footer .footer-video-placeholder{--footer-video-size:102px}
 footer .footer-video-ring{inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px)}
 footer .footer-video-center{inset:auto;top:50%;left:50%;transform:translate(-50%,-50%);width:calc(var(--footer-video-size) + 24px);height:calc(var(--footer-video-size) + 24px);overflow:hidden;border:0;border-radius:50%;background:#000}
-footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:calc(var(--footer-video-size) * 1.95);height:calc(var(--footer-video-size) * 1.95);max-width:none;object-fit:contain;border-radius:0}
+footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:calc(var(--footer-video-size) * 2.4375);height:calc(var(--footer-video-size) * 2.4375);max-width:none;object-fit:contain;border-radius:0}
 @media(max-width:850px){footer .footer-video-placeholder{--footer-video-size:83px}}
 @media(max-width:600px){footer .footer-video-placeholder{--footer-video-size:calc(clamp(104px,34vw,132px) - 52px)}}
