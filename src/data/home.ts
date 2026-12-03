@@ -15,7 +15,7 @@ export const constructionStages=[
  {image:asset('/images/process/comprobar-y-mejorar.png'),date:'NOV – DIC 2026',title:'Comprobar y mejorar',text:'Probamos las piezas en computadora, corregimos errores y mejoramos el diseño.'},
  {image:asset('/images/process/construir-y-ensamblar.jpg'),date:'ENE – MAR 2027',title:'Construir y ensamblar',text:'Fabricamos las piezas, armamos el auto y ponemos en marcha el motor.'},
  {date:'ABR – MAY 2027',title:'Probar en pista',text:'Probamos el auto, ajustamos cada detalle y lo preparamos para competir.'},
- {date:'1 JUN 2027',title:'Presentar nuestro auto',text:'Terminamos el auto y lo exhibimos al público.'},
+ {image:asset('/images/process/presentar-nuestro-auto.jpg'),date:'1 JUN 2027',title:'Presentar nuestro auto',text:'Terminamos el auto y lo exhibimos al público.'},
  {date:'28 JUN 2027',title:'Rumbo a Brasil',text:'Enviamos el auto a Brasil para la competencia.'},
  {date:'28 JUL – 1 AGO 2027',title:'Competir en Brasil',text:'Llevamos el trabajo del equipo a la pista en Formula SAE Brazil.'},
 ];
