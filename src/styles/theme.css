@@ -370,3 +370,7 @@ footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:t
 @media(prefers-reduced-motion:reduce){.driver-photo-slot img{transition:none}.driver-card:hover .driver-photo-slot img,.driver-card:focus-visible .driver-photo-slot img{transform:none}}
 
 .next-stage-card.is-current .next-stage-image:before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:var(--brand-crimson);z-index:1}
+
+/* Mantener la página dentro del ancho de pantalla sin bloquear el scroll vertical. */
+html,body{max-width:100%;overflow-x:clip}
+#root,main{min-width:0;max-width:100%}
