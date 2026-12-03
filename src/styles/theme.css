@@ -380,7 +380,10 @@ html,body{max-width:100%;overflow-x:clip}
 .team-hero-image{filter:none;object-position:center center}
 .team-hero-shade{background:linear-gradient(0deg,rgba(0,0,0,.87),rgba(0,0,0,.1) 80%)}
 .team-hero .container{max-width:none;margin:0;padding:130px 28px 28px}
-.team-hero h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(2rem,3.5vw,3.35rem);font-weight:800;line-height:1.06;letter-spacing:-.035em;margin:0;text-shadow:0 2px 12px rgba(0,0,0,.5)}
-.team-hero h1 span{display:block}
+.team-hero h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(2.4rem,4.2vw,4.02rem);font-weight:800;line-height:1.06;letter-spacing:-.035em;margin:0;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.team-hero h1 span{display:block;white-space:nowrap}
 .team-hero h1 .team-hero-word{color:#c8c9ca;font-weight:400}
-@media(max-width:850px){.team-hero .container{padding:120px 20px 24px}.team-hero h1{font-size:clamp(1.8rem,5.7vw,2.7rem)}}
+@media(max-width:850px){.team-hero .container{padding:120px 20px 24px}.team-hero h1{font-size:clamp(1.4rem,6.84vw,3.24rem)}}
+
+.team-hero-category{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-family:Arial,Helvetica,sans-serif;font-size:clamp(.85rem,1.2vw,1rem);font-weight:700;line-height:1.2;letter-spacing:0;color:var(--brand-white)}
+.team-hero-category img{width:44px;height:29px;object-fit:contain;flex:none}

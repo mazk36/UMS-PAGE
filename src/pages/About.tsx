@@ -6,7 +6,8 @@ function TeamHero(){
     <img className="team-hero-image" src={asset('/images/team/pit-wall-engineers.png')} alt="Ingenieros trabajando en el muro de boxes"/>
     <div className="team-hero-shade" aria-hidden="true"/>
     <div className="container">
-      <h1 id="team-hero-title"><span>UNI MOTORSPORT</span><span>FORMULA SAE</span><span className="team-hero-word">TEAM</span></h1>
+      <p className="team-hero-category"><img src={asset('/logos/sae/sae-international.png')} alt="SAE International"/><span>FORMULA SAE</span></p>
+      <h1 id="team-hero-title"><span>UNI MOTORSPORT</span><span className="team-hero-word">TEAM</span></h1>
     </div>
   </section>;
 }
