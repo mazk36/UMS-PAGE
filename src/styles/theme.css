@@ -300,3 +300,12 @@ footer .footer-video-center{inset:auto;top:50%;left:50%;transform:translate(-50%
 footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:calc(var(--footer-video-size) * 2.4375);height:calc(var(--footer-video-size) * 2.4375);max-width:none;object-fit:contain;border-radius:0}
 @media(max-width:850px){footer .footer-video-placeholder{--footer-video-size:83px}}
 @media(max-width:600px){footer .footer-video-placeholder{--footer-video-size:calc(clamp(104px,34vw,132px) - 52px)}}
+
+/* UM 27: vehicle artwork and driver, following the supplied racing reference. */
+.vehicle-driver-feature{background:#080808;color:var(--brand-white);padding:clamp(36px,5vw,72px) clamp(20px,4vw,64px)}
+.vehicle-driver-layout{max-width:1600px;margin:0 auto;display:grid;grid-template-columns:minmax(0,3.5fr) minmax(210px,1fr);gap:clamp(30px,6vw,85px);align-items:center}
+.vehicle-driver-art{min-width:0}.vehicle-driver-art img{display:block;width:100%;height:auto;object-fit:contain}
+.vehicle-driver-info{align-self:center;padding-bottom:24px;border-bottom:1px solid var(--line-dark)}
+.vehicle-driver-info p{color:var(--brand-silver);font-size:1.2rem;line-height:1.4;margin:0 0 5px}
+.vehicle-driver-info h2{font-family:var(--font-body);font-weight:700;font-size:clamp(1.5rem,2.1vw,1.85rem);line-height:1.2;letter-spacing:-.02em;margin:0;text-transform:none;overflow-wrap:normal}
+@media(max-width:700px){.vehicle-driver-layout{grid-template-columns:1fr;gap:25px}.vehicle-driver-feature{padding:32px 20px 42px}.vehicle-driver-info{padding-bottom:20px}.vehicle-driver-info h2{font-size:1.6rem}}
