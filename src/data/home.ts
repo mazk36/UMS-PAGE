@@ -10,7 +10,7 @@ export const homeContent={
 };
 
 export const constructionStages=[
- {image:asset('/images/vehicle/um27-racing-poster.png'),date:'ENE – FEB 2026',title:'Definir el rumbo',text:'Analizamos el reglamento de Formula SAE y planificamos el proyecto completo.'},
+ {image:asset('/images/process/definir-el-rumbo.jpg'),date:'ENE – FEB 2026',title:'Definir el rumbo',text:'Analizamos el reglamento de Formula SAE y planificamos el proyecto completo.'},
  {image:asset('/images/vehicle/chassis-solidworks.png'),imageFrame:'230 170 1088 640',date:'ABR – OCT 2026',title:'Diseñar el auto',text:'Diseñamos el auto completo, pieza por pieza.'},
  {date:'NOV – DIC 2026',title:'Comprobar y mejorar',text:'Probamos las piezas en computadora, corregimos errores y mejoramos el diseño.'},
  {date:'ENE – MAR 2027',title:'Construir y ensamblar',text:'Fabricamos las piezas, armamos el auto y ponemos en marcha el motor.'},
