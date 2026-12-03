@@ -368,3 +368,5 @@ footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:t
 @media(hover:hover){.driver-card:hover .driver-photo-slot img{transform:scale(1.08)}}
 .driver-card:focus-visible .driver-photo-slot img{transform:scale(1.08)}
 @media(prefers-reduced-motion:reduce){.driver-photo-slot img{transition:none}.driver-card:hover .driver-photo-slot img,.driver-card:focus-visible .driver-photo-slot img{transform:none}}
+
+.next-stage-card.is-current .next-stage-image:before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:var(--brand-crimson);z-index:1}
