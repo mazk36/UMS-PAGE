@@ -361,3 +361,10 @@ footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:t
 
 .driver-photo-slot img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
 .driver-photo-slot:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.85));pointer-events:none}
+
+/* Transparent portraits over the UMS red backdrop; only the subject scales. */
+.driver-photo-slot{background:radial-gradient(ellipse at 50% 30%,#ef2424 0%,var(--brand-crimson) 45%,#680000 100%)}
+.driver-photo-slot img{transform:scale(1);transform-origin:50% 30%;transition:transform .55s cubic-bezier(.2,.65,.25,1)}
+@media(hover:hover){.driver-card:hover .driver-photo-slot img{transform:scale(1.08)}}
+.driver-card:focus-visible .driver-photo-slot img{transform:scale(1.08)}
+@media(prefers-reduced-motion:reduce){.driver-photo-slot img{transition:none}.driver-card:hover .driver-photo-slot img,.driver-card:focus-visible .driver-photo-slot img{transform:none}}
