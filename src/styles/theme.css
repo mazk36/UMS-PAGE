@@ -309,3 +309,10 @@ footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:t
 .vehicle-driver-info p{color:var(--brand-silver);font-size:1.2rem;line-height:1.4;margin:0 0 5px}
 .vehicle-driver-info h2{font-family:var(--font-body);font-weight:700;font-size:clamp(1.5rem,2.1vw,1.85rem);line-height:1.2;letter-spacing:-.02em;margin:0;text-transform:none;overflow-wrap:normal}
 @media(max-width:700px){.vehicle-driver-layout{grid-template-columns:1fr;gap:25px}.vehicle-driver-feature{padding:32px 20px 42px}.vehicle-driver-info{padding-bottom:20px}.vehicle-driver-info h2{font-size:1.6rem}}
+
+/* More room for the car feature, with artwork closer to the left edge. */
+.vehicle-driver-feature{padding:44px clamp(20px,3.4vw,52px) 80px;min-height:620px}
+.vehicle-driver-heading{max-width:1600px;margin:0 auto 48px;font-family:var(--font-body);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:700;line-height:1.15;letter-spacing:-.025em}
+.vehicle-driver-layout{grid-template-columns:minmax(0,3.7fr) minmax(210px,1fr);gap:clamp(28px,4vw,60px)}
+.vehicle-driver-art{margin-left:-24px}
+@media(max-width:700px){.vehicle-driver-feature{padding:32px 20px 50px;min-height:0}.vehicle-driver-heading{margin-bottom:28px}.vehicle-driver-layout{grid-template-columns:1fr;gap:25px}.vehicle-driver-art{margin-left:-12px}}
