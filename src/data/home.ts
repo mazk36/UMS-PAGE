@@ -10,12 +10,12 @@ export const homeContent={
 };
 
 export const constructionStages=[
- {title:'Definir el rumbo',text:'Revisamos las reglas y decidimos cómo será nuestro auto.'},
- {title:'Dar forma al auto',text:'Mejoramos su estructura y elegimos los principales componentes.'},
- {title:'Preparar la construcción',text:'Comprobamos el diseño, preparamos los planos y conseguimos los materiales.'},
- {title:'Construir la estructura',text:'Armamos la base del auto y terminamos de diseñar sus sistemas.'},
- {title:'Fabricar las piezas',text:'Construimos los componentes y recibimos el motor y los neumáticos.'},
- {title:'Ensamblar el auto',text:'Unimos todas las piezas, conectamos los sistemas y encendemos el motor.'},
- {title:'Salir a pista',text:'Probamos el auto y ajustamos frenos, dirección y motor.'},
- {title:'Afinar cada detalle',text:'Volvemos a pista para mejorar el rendimiento y comprobar que todo funcione.'},
+ {date:'DIC 2026',title:'Definir el rumbo',text:'Revisamos las reglas y decidimos cómo será nuestro auto.'},
+ {date:'ENE 2027',title:'Dar forma al auto',text:'Mejoramos su estructura y elegimos los principales componentes.'},
+ {date:'FEB 2027',title:'Preparar la construcción',text:'Comprobamos el diseño, preparamos los planos y conseguimos los materiales.'},
+ {date:'MAR 2027',title:'Construir la estructura',text:'Armamos la base del auto y terminamos de diseñar sus sistemas.'},
+ {date:'ABR 2027',title:'Fabricar las piezas',text:'Construimos los componentes y recibimos el motor y los neumáticos.'},
+ {date:'MAY 2027',title:'Ensamblar el auto',text:'Unimos todas las piezas, conectamos los sistemas y encendemos el motor.'},
+ {date:'JUN 2027',title:'Salir a pista',text:'Probamos el auto y ajustamos frenos, dirección y motor.'},
+ {date:'JUL 2027',title:'Afinar cada detalle',text:'Volvemos a pista para mejorar el rendimiento y comprobar que todo funcione.'},
 ];

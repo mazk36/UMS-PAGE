@@ -348,3 +348,9 @@ footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:t
 .sae-editorial .process-grid p{color:var(--brand-silver)}
 @media(max-width:900px){.sae-editorial-layout{grid-template-columns:minmax(0,1.3fr) minmax(280px,1fr)}.sae-editorial-topic{padding:20px}.sae-editorial-photo img{min-height:650px}}
 @media(max-width:650px){.sae-editorial{padding:36px 20px 50px}.sae-editorial-heading{align-items:flex-start;flex-direction:column;gap:18px}.sae-editorial-layout{grid-template-columns:1fr}.sae-editorial-photo img{min-height:0;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 65%}.sae-editorial-topics{grid-template-rows:auto}.sae-editorial-topic{padding:24px}.sae-editorial-heading .button{white-space:normal}}
+
+/* Calendar typography inspired by the supplied racing event reference. */
+.next-stages-heading .next-stages-estimate{font-family:Arial,Helvetica,sans-serif;font-size:.875rem;color:#606060;margin:10px 0 0}
+.next-stage-content .next-stage-date{display:block;font-family:Arial,Helvetica,sans-serif;color:#080808;font-size:clamp(1.5rem,2.3vw,2rem);font-weight:800;line-height:1.15;letter-spacing:-.045em;margin:0 0 4px}
+.next-stage-content h3{font-family:Arial,Helvetica,sans-serif;font-size:clamp(1.3rem,2vw,1.8rem);font-weight:400;line-height:1.2;letter-spacing:-.035em;color:#55585b;margin:0 0 12px}
+.next-stage-content p{font-family:Arial,Helvetica,sans-serif;font-size:.9rem;line-height:1.5}
