@@ -16,7 +16,7 @@ function FooterVideoPlaceholder(){
    <defs><path id="footer-video-circle" d="M 80,80 m -62,0 a 62,62 0 1,1 124,0 a 62,62 0 1,1 -124,0"/></defs>
    <text><textPath href="#footer-video-circle">UNI MOTORSPORT · LAYLA V-1 · UNI MOTORSPORT · LAYLA V-1 ·</textPath></text>
   </svg>
-  <span className="footer-video-center"><video src={asset('/videos/ums-footer.mp4')} autoPlay muted loop playsInline onLoadedMetadata={event=>{event.currentTarget.playbackRate=0.75;}} preload="metadata" aria-label="UNI Motorsport"/></span>
+  <span className="footer-video-center"><video src={asset('/videos/ums-footer-spaced.mp4')} autoPlay muted loop playsInline onLoadedMetadata={event=>{event.currentTarget.playbackRate=0.75;}} preload="metadata" aria-label="UNI Motorsport"/></span>
  </div>;
 }
 
