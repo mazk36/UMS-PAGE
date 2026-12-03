@@ -19,3 +19,10 @@ export const constructionStages=[
  {date:'28 JUN 2027',title:'Rumbo a Brasil',text:'Enviamos el auto a Brasil para la competencia.'},
  {date:'28 JUL – 1 AGO 2027',title:'Competir en Brasil',text:'Llevamos el trabajo del equipo a la pista en Formula SAE Brazil.'},
 ];
+
+export const competitionSections=[
+ {title:'El mundo como pista',text:'Formula SAE reúne a universidades de todo el mundo con un gran reto: diseñar, financiar y construir un auto de fórmula para competir en pruebas y carreras.'},
+ {title:'Una idea, muchos aliados',text:'Todo empieza con el diseño del auto y la búsqueda de patrocinadores que aporten piezas o dinero para hacerlo realidad.'},
+ {title:'Del taller al asfalto',text:'Fabricamos y ensamblamos el auto. Después lo probamos en distintos circuitos para ajustar cada detalle y prepararlo para competir.'},
+ {title:'Brasil, la gran prueba',text:'El auto viaja a Brasil para afrontar cinco pruebas en pista. El cierre es una carrera de resistencia en la que medimos nuestro trabajo frente a otros equipos universitarios.'},
+];
