@@ -293,4 +293,10 @@ footer :focus-visible{outline-color:var(--brand-crimson)}
 .next-stage-content{padding:17px 0 8px}.next-stage-content span{color:#666;font-size:.7rem}.next-stage-content h3{font-size:clamp(1.2rem,1.8vw,1.7rem);margin:7px 0;color:#111}.next-stage-content p{color:#606060;font-size:.9rem}
 @media(max-width:600px){.next-stages-grid{gap:14px}.next-stage-card{flex-basis:64vw;padding:0}.next-stage-card.is-large{flex-basis:82vw}.next-stage-content h3{font-size:1.25rem}.next-stage-content p{font-size:.875rem}}
 
-footer .footer-video-center{overflow:hidden;border:0;background:#000}footer .footer-video-center video{width:100%;height:100%;object-fit:cover;border-radius:50%}
+/* The circular mask grows independently from the fixed video dimensions. */
+footer .footer-video-placeholder{--footer-video-size:102px}
+footer .footer-video-ring{inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px)}
+footer .footer-video-center{inset:auto;top:50%;left:50%;transform:translate(-50%,-50%);width:calc(var(--footer-video-size) + 24px);height:calc(var(--footer-video-size) + 24px);overflow:hidden;border:0;border-radius:50%;background:#000}
+footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:var(--footer-video-size);height:var(--footer-video-size);max-width:none;object-fit:contain;border-radius:0}
+@media(max-width:850px){footer .footer-video-placeholder{--footer-video-size:83px}}
+@media(max-width:600px){footer .footer-video-placeholder{--footer-video-size:calc(clamp(104px,34vw,132px) - 52px)}}
