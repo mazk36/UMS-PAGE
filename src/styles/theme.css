@@ -292,3 +292,5 @@ footer :focus-visible{outline-color:var(--brand-crimson)}
 .next-stage-image{width:100%;aspect-ratio:4/3;background:linear-gradient(135deg,#e4e4e2,#c6c6c4);position:relative}
 .next-stage-content{padding:17px 0 8px}.next-stage-content span{color:#666;font-size:.7rem}.next-stage-content h3{font-size:clamp(1.2rem,1.8vw,1.7rem);margin:7px 0;color:#111}.next-stage-content p{color:#606060;font-size:.9rem}
 @media(max-width:600px){.next-stages-grid{gap:14px}.next-stage-card{flex-basis:64vw;padding:0}.next-stage-card.is-large{flex-basis:82vw}.next-stage-content h3{font-size:1.25rem}.next-stage-content p{font-size:.875rem}}
+
+footer .footer-video-center{overflow:hidden;border:0}footer .footer-video-center video{width:100%;height:100%;object-fit:cover;border-radius:50%}

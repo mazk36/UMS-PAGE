@@ -1,8 +1,9 @@
 import {useState} from 'react';
 import {Link,NavLink,Outlet,useLocation} from 'react-router-dom';
-import {ChevronUp,Menu,Play,X} from 'lucide-react';
+import {ChevronUp,Menu,X} from 'lucide-react';
 import {site,navigation} from '../data/site';
 import {brand} from '../data/brand';
+import {asset} from '../utils/asset';
 import {usePage} from '../hooks/usePage';
 
 export function Logo({light=false}:{light?:boolean}){
@@ -10,12 +11,12 @@ export function Logo({light=false}:{light?:boolean}){
 }
 
 function FooterVideoPlaceholder(){
- return <div className="footer-video-placeholder" role="img" aria-label="Espacio reservado para el video circular de UNI Motorsport">
+ return <div className="footer-video-placeholder" aria-label="Video de UNI Motorsport">
   <svg className="footer-video-ring" viewBox="0 0 160 160" aria-hidden="true">
    <defs><path id="footer-video-circle" d="M 80,80 m -62,0 a 62,62 0 1,1 124,0 a 62,62 0 1,1 -124,0"/></defs>
    <text><textPath href="#footer-video-circle">UNI MOTORSPORT · LAYLA V-1 · UNI MOTORSPORT · LAYLA V-1 ·</textPath></text>
   </svg>
-  <span className="footer-video-center"><Play size={23} fill="currentColor" aria-hidden="true"/></span>
+  <span className="footer-video-center"><video src={asset('/videos/ums-footer.mp4')} autoPlay muted loop playsInline preload="metadata" aria-label="UNI Motorsport"/></span>
  </div>;
 }
 
