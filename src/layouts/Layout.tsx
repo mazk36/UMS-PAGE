@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import {Link,NavLink,Outlet,useLocation} from 'react-router-dom';
-import {ChevronUp,Menu,X} from 'lucide-react';
+import {Menu,X} from 'lucide-react';
 import {site,navigation} from '../data/site';
 import {brand} from '../data/brand';
 import {asset} from '../utils/asset';
@@ -69,9 +69,7 @@ export default function Layout(){
     </div>
     <div className="footer-bottom">
      <span>© {new Date().getFullYear()} UMS · UNI Motorsport · {site.location}</span>
-     <a href="#main" aria-label="Volver arriba"><ChevronUp size={20}/></a>
     </div>
-    <p className="draft-note">{site.notice}. Recursos de identidad proporcionados por el equipo.</p>
    </div>
   </footer>
  </>;
