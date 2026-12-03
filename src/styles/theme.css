@@ -374,3 +374,13 @@ footer .footer-video-center video{position:absolute;top:50%;left:50%;transform:t
 /* Mantener la página dentro del ancho de pantalla sin bloquear el scroll vertical. */
 html,body{max-width:100%;overflow-x:clip}
 #root,main{min-width:0;max-width:100%}
+
+/* Portada de Nosotros con la tipografía editorial de Inicio. */
+.team-hero{height:100svh;min-height:600px;border-top:0;align-items:flex-end}
+.team-hero-image{filter:none;object-position:center center}
+.team-hero-shade{background:linear-gradient(0deg,rgba(0,0,0,.87),rgba(0,0,0,.1) 80%)}
+.team-hero .container{max-width:none;margin:0;padding:130px 28px 28px}
+.team-hero h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(2rem,3.5vw,3.35rem);font-weight:800;line-height:1.06;letter-spacing:-.035em;margin:0;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.team-hero h1 span{display:block}
+.team-hero h1 .team-hero-word{color:#c8c9ca;font-weight:400}
+@media(max-width:850px){.team-hero .container{padding:120px 20px 24px}.team-hero h1{font-size:clamp(1.8rem,5.7vw,2.7rem)}}
