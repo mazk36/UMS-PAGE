@@ -13,7 +13,7 @@ export const constructionStages=[
  {image:asset('/images/process/definir-el-rumbo.jpg'),date:'ENE – FEB 2026',title:'Definir el rumbo',text:'Analizamos el reglamento de Formula SAE y planificamos el proyecto completo.'},
  {image:asset('/images/process/diseno-planos.jpg'),date:'ABR – OCT 2026',title:'Diseñar el auto',text:'Diseñamos el auto completo, pieza por pieza.'},
  {image:asset('/images/process/comprobar-y-mejorar.png'),date:'NOV – DIC 2026',title:'Comprobar y mejorar',text:'Probamos las piezas en computadora, corregimos errores y mejoramos el diseño.'},
- {date:'ENE – MAR 2027',title:'Construir y ensamblar',text:'Fabricamos las piezas, armamos el auto y ponemos en marcha el motor.'},
+ {image:asset('/images/process/construir-y-ensamblar.jpg'),date:'ENE – MAR 2027',title:'Construir y ensamblar',text:'Fabricamos las piezas, armamos el auto y ponemos en marcha el motor.'},
  {date:'ABR – MAY 2027',title:'Probar en pista',text:'Probamos el auto, ajustamos cada detalle y lo preparamos para competir.'},
  {date:'1 JUN 2027',title:'Presentar nuestro auto',text:'Terminamos el auto y lo exhibimos al público.'},
  {date:'28 JUN 2027',title:'Rumbo a Brasil',text:'Enviamos el auto a Brasil para la competencia.'},
