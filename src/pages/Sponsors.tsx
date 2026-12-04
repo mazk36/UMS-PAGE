@@ -61,21 +61,14 @@ function SponsorsShowcase(){
 }
 
 function SignaturesCampaign(){
-  return <section className="signatures-campaign" aria-labelledby="signatures-campaign-title">
-    <div className="container signatures-campaign-grid">
-      <div className="signatures-campaign-copy">
-        <p className="eyebrow">UNA CONTRIBUCIÓN QUE RUEDA CON NOSOTROS</p>
-        <h2 id="signatures-campaign-title">200 FIRMAS</h2>
-        <p className="signatures-campaign-lead">Por S/ 35, tu nombre puede ir en el auto.</p>
-        <p>Queremos reunir 200 apoyos para impulsar Layla V-1. Iremos agregando aquí los nombres y firmas de quienes se sumen a esta iniciativa.</p>
-        <a className="button signatures-campaign-cta" href="#donaciones">Aportar S/ 35</a>
-      </div>
-      <div className="signatures-board" aria-label="Espacio para los nombres y firmas de los colaboradores">
-        <div className="signatures-board-head"><span>NOMBRE</span><span>FIRMA</span></div>
-        <div className="signatures-board-empty">
-          <p>Los nombres y firmas se incorporarán conforme confirmemos cada apoyo.</p>
-        </div>
-      </div>
+  return <section className="signatures-campaign signatures-photo-campaign" aria-labelledby="signatures-campaign-title">
+    <img className="signatures-campaign-image" src={asset('/images/partners/signatures-charles-leclerc.jpg')} alt="Charles Leclerc firmando un autógrafo a los aficionados" loading="lazy"/>
+    <div className="signatures-photo-content">
+      <p className="eyebrow">200 FIRMAS / UNI MOTORSPORT</p>
+      <h2 id="signatures-campaign-title">TU FIRMA EN<br/>NUESTRO AUTO.</h2>
+      <p className="signatures-photo-lead">Por S/ 35, tu nombre puede ir en Layla V-1.</p>
+      <p>200 nombres. Un mismo camino a la pista. Iremos incorporando los nombres y firmas de quienes se sumen.</p>
+      <a className="button signatures-campaign-cta" href="#donaciones">Quiero firmar <span aria-hidden="true">↗</span></a>
     </div>
   </section>;
 }

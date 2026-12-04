@@ -467,3 +467,15 @@ footer .footer-partners-logos span{font-family:Arial,Helvetica,sans-serif;font-s
 @media(max-width:900px){.partner-feature,.partner-feature.is-reversed{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}.partner-feature-tier{margin-bottom:24px}.partner-feature-copy>p:not(.partner-feature-tier){font-size:.95rem}.partner-feature.is-reversed{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
 @media(max-width:600px){.partners-hero-premium .container{padding:120px 20px 24px}.partners-hero-premium h1{font-size:clamp(1.8rem,5.7vw,2.7rem)}.partner-editorial{padding:40px 0}.partner-feature,.partner-feature.is-reversed{grid-template-columns:1fr;gap:22px}.partner-feature.is-reversed>.partner-brand-panel,.partner-feature.is-reversed>.partner-feature-copy{grid-column:auto;grid-row:auto}.partner-feature+.partner-feature{margin-top:48px}.partner-feature-tier{font-size:2rem;margin-bottom:20px}.partner-feature-copy{padding:0}.partner-brand-panel{border-radius:0 0 44px 0}.partner-directory{padding:40px 0 48px}.partner-directory-grid{grid-template-columns:1fr;gap:30px}.partner-directory-card .partner-brand-panel{aspect-ratio:1.94}}
 @media(prefers-reduced-motion:reduce){.partner-brand-panel,.partner-brand-panel img,.partner-discover span{transition:none}a.partner-brand-panel:hover img,.partner-directory-card:hover img{transform:none}}
+
+/* Campaña de firmas sobre fotografía, a todo el ancho. */
+.signatures-campaign.signatures-photo-campaign{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:640px;height:90svh;max-height:1000px;padding:0;background:#111;color:#fff;overflow:hidden}
+.signatures-campaign-image{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.signatures-photo-campaign:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,.08) 80%),linear-gradient(0deg,rgba(0,0,0,.76),transparent 85%)}
+.signatures-photo-content{padding:clamp(32px,4vw,58px) clamp(20px,3.4vw,52px);max-width:800px}
+.signatures-photo-campaign .eyebrow{font-family:Arial,Helvetica,sans-serif;color:#fff;font-size:.8rem;letter-spacing:.12em;margin:0 0 18px}
+.signatures-photo-campaign h2{font-family:Arial,Helvetica,sans-serif;font-size:clamp(2.2rem,4.2vw,4.02rem);font-weight:800;line-height:1.06;letter-spacing:-.035em;color:#fff;margin:0 0 22px}
+.signatures-photo-campaign p{color:#fff;max-width:48ch;line-height:1.5;font-size:1rem;margin-bottom:12px}
+.signatures-photo-campaign .signatures-photo-lead{font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:500}
+.signatures-photo-campaign .button{margin-top:16px;display:inline-flex;gap:30px}.signatures-photo-campaign .button span{font-size:1.3rem}
+@media(max-width:600px){.signatures-campaign.signatures-photo-campaign{height:85svh;min-height:620px}.signatures-campaign-image{object-position:62% center}.signatures-photo-content{padding-block:32px}.signatures-photo-campaign h2{font-size:clamp(2rem,8vw,3rem)}.signatures-photo-campaign p{font-size:.95rem}}
