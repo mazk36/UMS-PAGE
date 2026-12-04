@@ -436,7 +436,7 @@ footer .footer-partners-logos span{font-family:Arial,Helvetica,sans-serif;font-s
 
 /* Partners: portada inmersiva y alianzas en formato editorial. */
 .partners-hero.partners-hero-premium{height:100svh;min-height:600px;display:flex;align-items:flex-end;padding:0;background:#080808;border:0;color:#fff}
-.partners-hero-premium:before{transform:none;background-position:center;filter:grayscale(1)}
+.partners-hero-premium:before{transform:none;background-position:center 35%;filter:none}
 .partners-hero-premium:after{background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.08) 80%)}
 .partners-hero-premium .container{width:100%;max-width:none;margin:0;padding:130px 28px 28px}
 .partners-hero-premium .eyebrow{font-family:Arial,Helvetica,sans-serif;color:#fff;font-size:.8rem;letter-spacing:.12em;margin:0 0 16px}

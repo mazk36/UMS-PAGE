@@ -132,7 +132,7 @@ function GeneralDonations(){
 }
 
 export default function Sponsors(){
-  const partnerImageStyle={'--partners-image':`url("${asset('/images/partners/uni-campus.png')}")`} as CSSProperties;
+  const partnerImageStyle={'--partners-image':`url("${asset('/images/partners/partners-hero-bahrain.jpg')}")`} as CSSProperties;
 
   return <>
     <section className="partners-hero partners-hero-premium" style={partnerImageStyle} aria-labelledby="partners-hero-title">
