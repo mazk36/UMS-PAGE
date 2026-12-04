@@ -13,7 +13,6 @@ const partnerBenefits=[
 
 
 
-const openPartnerLevels=['Platino','Oro','Plata'];
 
 const partnerWays=[
   {icon:Euro,title:'APORTE ECONÓMICO',text:'Contribuye a cubrir materiales, fabricación, logística y la participación del equipo en competencia.'},
@@ -42,30 +41,34 @@ function WhyPartner(){
 }
 
 function SponsorsShowcase(){
-  return <section className="sponsors-showcase" aria-labelledby="sponsors-showcase-title">
-    <div className="container">
-      <header className="sponsors-showcase-intro">
-        <p className="eyebrow">EL APOYO QUE NOS IMPULSA</p>
-        <h2 id="sponsors-showcase-title">NUESTROS PATROCINADORES</h2>
-        <p>Gracias a quienes hacen posible nuestro proyecto.</p>
-      </header>
-      <div className="sponsor-levels">
-        {openPartnerLevels.map(level=><section className="sponsor-level" key={level} aria-labelledby={`sponsor-level-${level.toLowerCase()}`}>
-          <div className="sponsor-level-heading"><h3 id={`sponsor-level-${level.toLowerCase()}`}>{level}</h3></div>
-          <p className="sponsor-level-empty">Sin patrocinadores por el momento.</p>
-        </section>)}
-        <section className="sponsor-level sponsor-level-bronze" aria-labelledby="sponsor-level-bronce">
-          <div className="sponsor-level-heading"><h3 id="sponsor-level-bronce">Bronce</h3></div>
-          <div className="sponsor-bronze-grid">
-            {bronzePartners.map(partner=><a className="sponsor-logo-card" key={partner.name} href={partner.url} target="_blank" rel="noreferrer">
-              <img src={asset(partner.logo)} alt={`Logotipo de ${partner.name}`}/>
-              <span>{partner.name}</span>
-            </a>)}
+  return <>
+    <section className="partner-editorial" aria-label="Conoce a nuestros partners">
+      <div className="partner-editorial-inner">
+        {bronzePartners.map((partner,index)=><article className={`partner-feature${index%2?' is-reversed':''}`} key={partner.name}>
+          <a className="partner-brand-panel" style={{'--partner-background':partner.background} as CSSProperties} href={partner.url} target="_blank" rel="noopener noreferrer" aria-label={`Visitar ${partner.name}`}>
+            <img src={asset(partner.logo)} alt={`Logotipo de ${partner.name}`} loading="lazy"/>
+          </a>
+          <div className="partner-feature-copy">
+            <p className="partner-feature-tier">Partner bronce</p>
+            <h2>{partner.name}</h2>
+            <p>{partner.description}</p>
+            <a className="partner-discover" href={partner.url} target="_blank" rel="noopener noreferrer">Conoce más <span aria-hidden="true">→</span></a>
           </div>
-        </section>
+        </article>)}
       </div>
-    </div>
-  </section>;
+    </section>
+    <section className="partner-directory" aria-labelledby="partner-directory-title">
+      <div className="partner-editorial-inner">
+        <h2 id="partner-directory-title">Nuestros partners</h2>
+        <div className="partner-directory-grid">
+          {bronzePartners.map(partner=><a className="partner-directory-card" key={partner.name} href={partner.url} target="_blank" rel="noopener noreferrer">
+            <div className="partner-brand-panel" style={{'--partner-background':partner.background} as CSSProperties}><img src={asset(partner.logo)} alt="" loading="lazy"/></div>
+            <h3>{partner.name}<span aria-hidden="true">→</span></h3>
+          </a>)}
+        </div>
+      </div>
+    </section>
+  </>;
 }
 
 function SignaturesCampaign(){
@@ -132,16 +135,14 @@ export default function Sponsors(){
   const partnerImageStyle={'--partners-image':`url("${asset('/images/partners/uni-campus.png')}")`} as CSSProperties;
 
   return <>
-    <section className="partners-hero" style={partnerImageStyle}>
+    <section className="partners-hero partners-hero-premium" style={partnerImageStyle} aria-labelledby="partners-hero-title">
       <div className="container">
-        <p className="eyebrow">UNI MOTORSPORT / PATROCINADORES</p>
-        <h1>CON LA AYUDA DE NUESTROS <span>PARTNERS</span></h1>
-        <p className="lead">Nada de esto sería posible sin ustedes.</p>
-        <a className="button partners-hero-cta" href="#colaborar">Quiero colaborar</a>
+        <p className="eyebrow">UNI MOTORSPORT / PARTNERS</p>
+        <h1 id="partners-hero-title">EL IMPULSO DETRÁS<br/>DE NUESTRO EQUIPO.</h1>
       </div>
     </section>
-    <WhyPartner/>
     <SponsorsShowcase/>
+    <WhyPartner/>
     <SignaturesCampaign/>
     <PartnerInvitation/>
     <GeneralDonations/>
