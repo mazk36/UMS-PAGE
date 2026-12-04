@@ -399,3 +399,25 @@ footer .footer-partners-logos a:hover{background:#f4f4f4}
 footer .footer-partners-logos img{width:92px;height:92px;object-fit:contain}
 footer .footer-partners-logos span{font-family:Arial,Helvetica,sans-serif;font-size:.85rem;font-weight:600;color:var(--brand-carbon);text-align:center;line-height:1.3}
 @media(max-width:600px){footer .footer-partners{padding-bottom:34px;margin-bottom:34px}footer .footer-partners-logos a{padding:24px 8px;gap:12px}footer .footer-partners-logos img{width:64px;height:64px}footer .footer-partners-logos span{font-size:.7rem}}
+
+/* Directorio de Nosotros: etiqueta lateral y tres retratos por fila. */
+.about-roster{background:#fff;color:#111;padding:64px clamp(20px,3.4vw,52px) 88px}
+.about-roster-section{display:grid;grid-template-columns:minmax(170px,.9fr) minmax(0,3fr);gap:32px;align-items:start}
+.about-roster-section+.about-roster-section{margin-top:88px}
+.about-roster-section>h2{font-family:Arial,Helvetica,sans-serif;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:800;letter-spacing:-.04em;line-height:1.15;margin:0;padding-top:3px}
+.about-roster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 20px}
+.about-person-card{min-width:0}
+.about-driver-photo{aspect-ratio:3/4;overflow:hidden;border-radius:3px;background:var(--brand-crimson)}
+.about-driver-photo img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .45s ease}
+.about-driver-photo.is-cutout{background:radial-gradient(ellipse at 50% 30%,#ef2424,var(--brand-crimson) 60%,#680000)}
+.about-driver-photo.is-cutout img{object-position:center top}
+.about-person-card h3{font-family:Arial,Helvetica,sans-serif;font-size:clamp(1.1rem,1.75vw,1.5rem);font-weight:400;line-height:1.25;letter-spacing:-.035em;margin:18px 0 0}
+.about-person-card p{font-size:.85rem;line-height:1.4;color:#666;margin:7px 0 0}
+.about-member-photo{aspect-ratio:1;display:grid;place-items:center;border-radius:3px;background:linear-gradient(135deg,#f1f1ef,#dededb)}
+.about-member-photo span{font-family:Arial,Helvetica,sans-serif;font-size:2rem;letter-spacing:-.04em;color:#a4a4a0}
+@media(hover:hover){.about-person-card:hover .about-driver-photo img{transform:scale(1.06)}}
+@media(max-width:900px){.about-roster-section{grid-template-columns:1fr;gap:24px}.about-roster-section+.about-roster-section{margin-top:64px}}
+@media(max-width:600px){.about-roster{padding:42px 20px 64px}.about-roster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.about-roster-section:first-child .about-roster-grid{grid-template-columns:1fr}.about-driver-photo{aspect-ratio:3/4}.about-person-card h3{margin-top:12px}.about-member-photo span{font-size:1.5rem}}
+@media(prefers-reduced-motion:reduce){.about-driver-photo img{transition:none}.about-person-card:hover .about-driver-photo img{transform:none}}
+
+.about-member-photo img{width:100%;height:100%;object-fit:cover;border-radius:inherit}

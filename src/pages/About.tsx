@@ -1,4 +1,4 @@
-import {Reveal,Button} from '../components/UI';
+import {aboutDrivers,teamPhotoSlots} from '../data/team';
 import {asset} from '../utils/asset';
 
 function TeamHero(){
@@ -12,4 +12,29 @@ function TeamHero(){
   </section>;
 }
 
-export default function About(){return <><TeamHero/><section className="section"><div className="container split"><Reveal><p className="eyebrow">UNIVERSIDAD NACIONAL DE INGENIERÍA</p><h2>FERIA UNICTEC</h2><p>Nos presentamos en la feria UNICTEC, realizada en la Universidad Nacional de Ingeniería, donde compartimos nuestro proyecto y tuvimos el stand más visitado.</p></Reveal><img className="unitec-photo" src={asset('/images/team/feria-unitec.png')} alt="Stand de UNI Motorsport con un simulador de carreras en la feria"/></div></section><section className="section muted"><div className="container"><p className="eyebrow">NUESTRO NORTE / PROPUESTA EDITORIAL</p><div className="three-grid">{[['Misión','Convertir el aprendizaje académico en experiencia práctica a través de un proyecto colaborativo de ingeniería.'],['Visión','Construir una plataforma de desarrollo estudiantil que pueda crecer, aprender y afrontar retos de competición.'],['Valores','Rigor técnico, colaboración, responsabilidad, curiosidad y mejora continua.']].map(([t,p])=><Reveal key={t} className="editorial-card"><h2>{t}</h2><p>{p}</p></Reveal>)}</div></div></section><section className="section"><div className="container split"><div><h2>UNA HISTORIA<br/>POR DOCUMENTAR.</h2><p>Los hitos merecen contarse con precisión.</p></div><div><h3>Trayectoria y logros</h3><p>Aquí incorporaremos la fundación del equipo, las temporadas, los prototipos y los resultados verificados. Todavía no se han proporcionado hitos oficiales.</p><div className="actions"><Button to="/equipo">Nuestro equipo</Button><Button to="/departamentos" outline>Departamentos</Button></div></div></div></section></>}
+function TeamDrivers(){
+  return <section className="about-roster-section" aria-labelledby="about-drivers-title">
+    <h2 id="about-drivers-title">NUESTROS PILOTOS</h2>
+    <div className="about-roster-grid">
+      {aboutDrivers.map(driver=><article className="about-person-card" key={driver.id}>
+        <div className={`about-driver-photo${driver.cutout?' is-cutout':''}`}><img src={asset(driver.photo)} alt={driver.photoAlt} loading="lazy"/></div>
+        <h3>{driver.name}</h3>
+      </article>)}
+    </div>
+  </section>;
+}
+
+function TeamGallery(){
+  return <section className="about-roster-section about-team-gallery" aria-labelledby="about-team-title">
+    <h2 id="about-team-title">NUESTRO EQUIPO</h2>
+    <div className="about-roster-grid">
+      {teamPhotoSlots.map(member=><article className="about-person-card" key={member.id}>
+        <div className="about-member-photo">{member.photo?<img src={asset(member.photo)} alt={member.name} loading="lazy"/>:<span role="img" aria-label={`Espacio para la foto del integrante ${member.id}`}>{String(member.id).padStart(2,'0')}</span>}</div>
+        <h3>{member.name}</h3>
+        <p>{member.area}</p>
+      </article>)}
+    </div>
+  </section>;
+}
+
+export default function About(){return <><TeamHero/><div className="about-roster"><TeamDrivers/><TeamGallery/></div></>}
