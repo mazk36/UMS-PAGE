@@ -14,3 +14,6 @@ export const teamPhotoSlots:TeamPhotoSlot[]=Array.from({length:25},(_,index)=>({
   area:'Área por confirmar',
   photo:null,
 }));
+
+// Incorporar aquí el enlace al formulario de inscripción cuando esté disponible.
+export const teamApplicationUrl:string|null=null;

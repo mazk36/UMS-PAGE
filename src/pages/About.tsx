@@ -1,4 +1,4 @@
-import {aboutDrivers,teamPhotoSlots} from '../data/team';
+import {aboutDrivers,teamPhotoSlots,teamApplicationUrl} from '../data/team';
 import {asset} from '../utils/asset';
 
 function TeamHero(){
@@ -37,4 +37,14 @@ function TeamGallery(){
   </section>;
 }
 
-export default function About(){return <><TeamHero/><div className="about-roster"><TeamDrivers/><TeamGallery/></div></>}
+function JoinTeam(){
+  return <section className="about-join-team" aria-labelledby="join-team-title">
+    <img className="about-join-image" src={asset('/images/team/join-team-celebration.png')} alt="Celebración del equipo McLaren" loading="lazy"/>
+    <div className="about-join-content">
+      <h2 id="join-team-title">ÚNETE AL EQUIPO.</h2>
+      {teamApplicationUrl?<a className="button" href={teamApplicationUrl} target="_blank" rel="noopener noreferrer">Quiero formar parte <span aria-hidden="true">↗</span></a>:<><button className="button" type="button" disabled aria-describedby="join-team-pending">Quiero formar parte <span aria-hidden="true">↗</span></button><p id="join-team-pending">Formulario próximamente.</p></>}
+    </div>
+  </section>;
+}
+
+export default function About(){return <><TeamHero/><div className="about-roster"><TeamDrivers/><TeamGallery/></div><JoinTeam/></>}
