@@ -3,6 +3,7 @@ import {Link,NavLink,Outlet,useLocation} from 'react-router-dom';
 import {Menu,X} from 'lucide-react';
 import {site,navigation} from '../data/site';
 import {brand} from '../data/brand';
+import {bronzePartners} from '../data/partners';
 import {asset} from '../utils/asset';
 import {usePage} from '../hooks/usePage';
 
@@ -44,6 +45,12 @@ export default function Layout(){
   {showCollaborate&&<section className="collaborate"><div className="container collaboration-grid"><div><p className="eyebrow">EL SIGUIENTE CAPÍTULO SE CONSTRUYE JUNTOS</p><h2>Tu talento.<br/>Nuestro impulso.</h2></div><div><p>Desde el aula hasta la pista. Hay un lugar para quienes quieren aprender, crear y llevar la ingeniería más lejos.</p><div className="actions"><Link className="button light" to="/contacto?interes=integrante">Quiero formar parte</Link><Link className="button outline" to="/patrocinadores">Quiero colaborar</Link></div></div></div></section>}
   <footer>
    <div className="container">
+    <section className="footer-partners" aria-labelledby="footer-partners-title">
+     <h2 id="footer-partners-title">UNI MOTORSPORT <span>PARTNERS</span></h2>
+     <div className="footer-partners-logos">
+      {bronzePartners.map(partner=><a key={partner.name} href={partner.url} target="_blank" rel="noopener noreferrer" aria-label={`Visitar ${partner.name} (se abre en otra pestaña)`}><img src={asset(partner.logo)} alt={partner.name} loading="lazy"/><span>{partner.name}</span></a>)}
+     </div>
+    </section>
     <div className="footer-grid">
      <div className="footer-brand">
       <Link to="/" aria-label="UMS · UNI Motorsport, inicio"><Logo light/></Link>
