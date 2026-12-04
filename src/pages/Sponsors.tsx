@@ -16,7 +16,7 @@ const partnerBenefits=[
 
 const partnerWays=[
   {icon:Euro,title:'APORTE ECONÓMICO',text:'Contribuye a cubrir materiales, fabricación, logística y la participación del equipo en competencia.'},
-  {icon:Package,title:'MATERIALES Y COMPONENTES',text:'Aporta piezas, materias primas o herramientas para el diseño y la construcción de Layla V-1.'},
+  {icon:Package,title:'MATERIALES Y COMPONENTES',text:'Aporta piezas, materias primas o herramientas para el diseño y la construcción de UM27.'},
   {icon:Wrench,title:'SERVICIOS Y CONOCIMIENTO',text:'Comparte tecnología, software, ensayos o formación técnica con nuestros estudiantes.'},
 ];
 
@@ -42,6 +42,13 @@ function WhyPartner(){
 
 function SponsorsShowcase(){
   return <>
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style={{position:'absolute'}}>
+      <defs>
+        <filter id="nexora-transparent-background" colorInterpolationFilters="sRGB">
+          <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 0 -4 0 -0.05"/>
+        </filter>
+      </defs>
+    </svg>
     <section className="partner-editorial" aria-label="Conoce a nuestros partners">
       <div className="partner-editorial-inner">
         {bronzePartners.map((partner,index)=><article className={`partner-feature${index%2?' is-reversed':''}`} key={partner.name}>
@@ -64,10 +71,9 @@ function SignaturesCampaign(){
   return <section className="signatures-campaign signatures-photo-campaign" aria-labelledby="signatures-campaign-title">
     <img className="signatures-campaign-image" src={asset('/images/partners/signatures-autographs-hq.png')} alt="Charles Leclerc firmando un autógrafo a los aficionados" loading="lazy"/>
     <div className="signatures-photo-content">
-      <p className="eyebrow">200 FIRMAS / UNI MOTORSPORT</p>
-      <h2 id="signatures-campaign-title">TU FIRMA EN<br/>NUESTRO AUTO.</h2>
-      <p className="signatures-photo-lead">Por S/ 35, tu nombre puede ir en Layla V-1.</p>
-      <p>200 nombres. Un mismo camino a la pista. Iremos incorporando los nombres y firmas de quienes se sumen.</p>
+      <h2 id="signatures-campaign-title">TU FIRMA EN<br/>NUESTRO AUTO</h2>
+      <p className="signatures-photo-lead">Tu nombre en el UM27. Tu pasión en cada vuelta.</p>
+      <p>200 firmas. Una historia por escribir. Deja tu huella en el auto que llevará nuestra ambición a la pista.</p>
       <a className="button signatures-campaign-cta" href="#donaciones">Quiero firmar <span aria-hidden="true">↗</span></a>
     </div>
   </section>;
@@ -79,8 +85,8 @@ function PartnerInvitation(){
       <div className="partner-invitation-copy">
         <p className="eyebrow">CONSTRUYAMOS ESTE RETO JUNTOS</p>
         <h2 id="partner-invitation-title">¿QUIERES SER PARTNER?</h2>
-        <p className="partner-invitation-description">Tu empresa puede impulsar el desarrollo de Layla V-1 y acompañar a UNI Motorsport en su camino hacia Formula SAE Brazil 2027.</p>
-        <p className="partner-invitation-signature">También puedes aportar S/ 35 y llevar tu nombre en el auto.</p>
+        <p className="partner-invitation-description">Tu empresa puede impulsar el desarrollo de UM27 y acompañar a UNI Motorsport en su camino hacia Formula SAE Brazil 2027.</p>
+        <p className="partner-invitation-signature">Deja tu firma en el UM27 y forma parte de nuestra historia.</p>
       </div>
       <div className="partner-invitation-grid">
         {partnerWays.map(({icon,title,text})=>{
@@ -102,7 +108,7 @@ function GeneralDonations(){
       <div className="general-donations-copy">
         <p className="eyebrow">CADA APORTE SUMA</p>
         <h2 id="general-donations-title">DONACIONES</h2>
-        <p>Usa el QR de Yape para aportar S/ 35 a la campaña de firmas o donar el monto que prefieras.</p>
+        <p>Usa el QR de Yape para sumarte a la campaña de firmas o donar el monto que prefieras.</p>
         <p className="general-donations-thanks">Gracias a todas las personas que, aun sin poder aportar grandes sumas, nos dan su granito de arena para sacar este proyecto adelante. Cada apoyo cuenta y nos impulsa a seguir construyendo.</p>
       </div>
       <figure className="donation-qr-card">

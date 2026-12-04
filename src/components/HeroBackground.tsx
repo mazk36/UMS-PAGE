@@ -5,5 +5,5 @@ export default function HeroBackground(){
  const video=useRef<HTMLVideoElement>(null);
  const reduced=useReducedMotion();
  useEffect(()=>{if(reduced)video.current?.pause();else video.current?.play().catch(()=>{});},[reduced]);
- return <video ref={video} className="hero-video" src={homeContent.heroVideo} poster={homeContent.heroPoster} muted loop playsInline preload="metadata" autoPlay={!reduced} aria-label="Video de presentación de Layla V-1"/>;
+ return <video ref={video} className="hero-video" src={homeContent.heroVideo} poster={homeContent.heroPoster} muted loop playsInline preload="metadata" autoPlay={!reduced} aria-label="Video de presentación de UM27"/>;
 }
