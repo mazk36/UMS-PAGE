@@ -57,17 +57,6 @@ function SponsorsShowcase(){
         </article>)}
       </div>
     </section>
-    <section className="partner-directory" aria-labelledby="partner-directory-title">
-      <div className="partner-editorial-inner">
-        <h2 id="partner-directory-title">Nuestros partners</h2>
-        <div className="partner-directory-grid">
-          {bronzePartners.map(partner=><a className="partner-directory-card" key={partner.name} href={partner.url} target="_blank" rel="noopener noreferrer">
-            <div className="partner-brand-panel" style={{'--partner-background':partner.background} as CSSProperties}><img src={asset(partner.logo)} alt="" loading="lazy"/></div>
-            <h3>{partner.name}<span aria-hidden="true">→</span></h3>
-          </a>)}
-        </div>
-      </div>
-    </section>
   </>;
 }
 
