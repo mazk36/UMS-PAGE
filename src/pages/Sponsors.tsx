@@ -62,7 +62,7 @@ function SponsorsShowcase(){
 
 function SignaturesCampaign(){
   return <section className="signatures-campaign signatures-photo-campaign" aria-labelledby="signatures-campaign-title">
-    <img className="signatures-campaign-image" src={asset('/images/partners/signatures-charles-leclerc.jpg')} alt="Charles Leclerc firmando un autógrafo a los aficionados" loading="lazy"/>
+    <img className="signatures-campaign-image" src={asset('/images/partners/signatures-autographs-hq.png')} alt="Charles Leclerc firmando un autógrafo a los aficionados" loading="lazy"/>
     <div className="signatures-photo-content">
       <p className="eyebrow">200 FIRMAS / UNI MOTORSPORT</p>
       <h2 id="signatures-campaign-title">TU FIRMA EN<br/>NUESTRO AUTO.</h2>
