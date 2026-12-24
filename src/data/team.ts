@@ -1,8 +1,8 @@
-// Retratos provisionales. Sustituir por las fotografías del equipo UMS.
+// Retratos y estados actuales de los tres pilotos.
 export const aboutDrivers=[
-  {id:1,name:'Marcelo Jauregui',photo:'/images/drivers/reference-lando.webp',photoAlt:'Fotografía provisional de Lando Norris; pendiente de reemplazar por el piloto UMS'},
-  {id:2,name:'Por confirmar',photo:'/images/drivers/reference-oscar.webp',photoAlt:'Fotografía provisional de Oscar Piastri; pendiente de reemplazar por el piloto UMS'},
-  {id:3,name:'Por confirmar',photo:'/images/drivers/piloto-3-cutout.png',photoAlt:'Fotografía provisional para el tercer piloto UMS',cutout:true},
+  {id:1,name:'Marcelo Jauregui',photo:'/images/drivers/marcelo-jauregui-portrait-hq.png',photoAlt:'Retrato de Marcelo Jauregui'},
+  {id:2,name:'Próximamente',photo:'/images/drivers/piloto-2-cutout.png',photoAlt:'Silueta del segundo piloto por anunciar',locked:true},
+  {id:3,name:'Próximamente',photo:'/images/drivers/piloto-3-cutout.png',photoAlt:'Silueta del tercer piloto por anunciar',locked:true},
 ];
 
 // 25 espacios editables para incorporar nombres, áreas y fotografías reales.
