@@ -485,7 +485,7 @@ footer .footer-partners-logos span{font-family:Arial,Helvetica,sans-serif;font-s
 
 
 .driver-photo-slot{isolation:isolate}
-.driver-card.is-featured .driver-photo-slot img{position:relative;z-index:1;object-fit:cover;object-position:center 10%}
+.driver-card.is-featured .driver-photo-slot img{position:relative;z-index:1;object-fit:cover;object-position:center 25%}
 .driver-card.is-featured .driver-photo-slot:after{z-index:2}
 .driver-card.is-locked .driver-photo-slot{background:radial-gradient(ellipse at 50% 30%,#ef2424 0%,#d40000 45%,#680000 100%)}
 .driver-card.is-locked .driver-photo-slot img{filter:brightness(.13) grayscale(1) blur(17px);transform:none}
