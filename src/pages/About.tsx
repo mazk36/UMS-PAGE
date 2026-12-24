@@ -1,5 +1,6 @@
-import {aboutDrivers,teamPhotoSlots,teamApplicationUrl} from '../data/team';
+import {teamPhotoSlots,teamApplicationUrl} from '../data/team';
 import {asset} from '../utils/asset';
+import {Drivers} from '../components/HomeSections';
 
 function TeamHero(){
   return <section className="team-hero" aria-labelledby="team-hero-title">
@@ -8,18 +9,6 @@ function TeamHero(){
     <div className="container">
       <p className="team-hero-category"><img src={asset('/logos/sae/sae-international.png')} alt="SAE International"/><span>FORMULA SAE</span></p>
       <h1 id="team-hero-title"><span>UNI MOTORSPORT</span><span className="team-hero-word">TEAM</span></h1>
-    </div>
-  </section>;
-}
-
-function TeamDrivers(){
-  return <section className="about-roster-section" aria-labelledby="about-drivers-title">
-    <h2 id="about-drivers-title">NUESTROS PILOTOS</h2>
-    <div className="about-roster-grid">
-      {aboutDrivers.map(driver=><article className="about-person-card" key={driver.id}>
-        <div className={`about-driver-photo${driver.cutout?' is-cutout':''}`}><img src={asset(driver.photo)} alt={driver.photoAlt} loading="lazy"/></div>
-        <h3>{driver.name}</h3>
-      </article>)}
     </div>
   </section>;
 }
@@ -47,4 +36,4 @@ function JoinTeam(){
   </section>;
 }
 
-export default function About(){return <><TeamHero/><div className="about-roster"><TeamDrivers/><TeamGallery/></div><JoinTeam/></>}
+export default function About(){return <><TeamHero/><Drivers/><div className="about-roster"><TeamGallery/></div><JoinTeam/></>}
