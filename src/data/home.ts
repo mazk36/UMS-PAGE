@@ -12,7 +12,7 @@ export const homeContent={
 export const constructionStages=[
  {image:asset('/images/process/definir-el-rumbo-team.png'),date:'ENE – FEB 2026',title:'Definir el rumbo',text:'Analizamos el reglamento de Formula SAE y planificamos el proyecto completo.'},
  {image:asset('/images/process/diseno-planos.jpg'),date:'ABR – OCT 2026',title:'Diseñar el auto',text:'Diseñamos el auto completo, pieza por pieza.'},
- {current:true,image:asset('/images/process/comprobar-y-mejorar.png'),date:'NOV – DIC 2026',title:'Comprobar y mejorar',text:'Probamos las piezas en computadora, corregimos errores y mejoramos el diseño.'},
+ {current:true,image:asset('/images/process/um27-simulation.png'),date:'NOV – DIC 2026',title:'Comprobar y mejorar',text:'Probamos las piezas en computadora, corregimos errores y mejoramos el diseño.'},
  {image:asset('/images/process/construir-y-ensamblar.jpg'),date:'ENE – MAR 2027',title:'Construir y ensamblar',text:'Fabricamos las piezas, armamos el auto y ponemos en marcha el motor.'},
  {image:asset('/images/process/completar-el-ensamblaje.jpg'),date:'ABR – MAY 2027',title:'Completar el ensamblaje',text:'Instalamos el motor y terminamos de ensamblar el auto completo.'},
  {image:asset('/images/process/presentar-nuestro-auto.jpg'),date:'1 JUN 2027',title:'Presentar nuestro auto',text:'Terminamos el auto y lo exhibimos al público.'},
