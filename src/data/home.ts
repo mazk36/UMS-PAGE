@@ -17,7 +17,7 @@ export const constructionStages=[
  {wideImage:true,image:asset('/images/process/completar-ensamblaje-um27.png'),date:'ABR – MAY 2027',title:'Completar el ensamblaje',text:'Instalamos el motor y terminamos de ensamblar el auto completo.'},
  {wideImage:true,image:asset('/images/process/presentar-nuestro-auto-um27.png'),date:'1 JUN 2027',title:'Presentar nuestro auto',text:'Terminamos el auto y lo exhibimos al público.'},
  {image:asset('/images/process/rumbo-a-brasil.jpg'),date:'28 JUN 2027',title:'Rumbo a Brasil',text:'Enviamos el auto a Brasil para la competencia.'},
- {image:asset('/images/process/competir-en-brasil.jpg'),date:'28 JUL – 1 AGO 2027',title:'Competir en Brasil',text:'Llevamos el trabajo del equipo a la pista en Formula SAE Brazil.'},
+ {image:asset('/images/process/competir-en-brasil-um27.png'),date:'28 JUL – 1 AGO 2027',title:'Competir en Brasil',text:'Llevamos el trabajo del equipo a la pista en Formula SAE Brazil.'},
 ];
 
 export const competitionSections=[
