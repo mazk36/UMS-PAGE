@@ -4,7 +4,7 @@ import {LockKeyhole} from 'lucide-react';
 
 function TeamHero(){
   return <section className="team-hero" aria-labelledby="team-hero-title">
-    <img className="team-hero-image" src={asset('/images/team/pit-wall-engineers.png')} alt="Ingenieros trabajando en el muro de boxes"/>
+    <img className="team-hero-image" src={asset('/images/team/ums-team-hero.png')} alt="Integrantes de UNI Motorsport celebrando junto al piloto del equipo"/>
     <div className="team-hero-shade" aria-hidden="true"/>
     <div className="container">
       <p className="team-hero-category"><img src={asset('/logos/sae/sae-international.png')} alt="SAE International"/><span>FORMULA SAE</span></p>
